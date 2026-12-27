@@ -2,6 +2,7 @@
   "project": "math-catalog",
   "version": "0.1.0",
   "lab": "Liquid Wood Labs",
+  "formulas": "formulas/entries.json",
   "catalog": "catalog/results.json",
   "mathematics": {
     "reference": "battery/MATHEMATICS.md",

@@ -10,6 +10,12 @@ This catalog collects mathematical statements from seven research repositories. 
 |---:|---:|---:|---:|
 | 35 | 22 | 9 | 6 |
 
+## Formula collection
+
+[Browse 89 standalone formulas](formulas/README.md) · [JSON with LaTeX](formulas/entries.json)
+
+The F series collects definitions, scores, models, conditions, conjectures and algorithms in neutral notation. These entries are separate from the 72 source statements. Their labels describe how to read them, without claiming originality or proof.
+
 ## Explore beyond the catalog
 
 [Public source inventory](inventory/README.md) · [Machine index](inventory/index.json)

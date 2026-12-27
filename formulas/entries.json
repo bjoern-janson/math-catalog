@@ -1,0 +1,718 @@
+{
+  "format": "math-catalog.formulas/1",
+  "status": "normalized, unverified",
+  "entries": [
+    {
+      "id": "F001",
+      "topic": "State and change",
+      "kind": "model",
+      "title": "Fixed dynamics",
+      "latex": "s_{t+1}=F(s_t,e_t)",
+      "description": "The same rule updates a state given an external input at each step."
+    },
+    {
+      "id": "F002",
+      "topic": "State and change",
+      "kind": "model",
+      "title": "Changing dynamics",
+      "latex": "s_{t+1}=F_t(s_t,e_t)",
+      "description": "The transition rule may itself vary over time."
+    },
+    {
+      "id": "F003",
+      "topic": "State and change",
+      "kind": "definition",
+      "title": "Extended state",
+      "latex": "z=(r,g,a,x,p,c,b,k)",
+      "description": "Record representation, generator, adoption, execution, reachable frontier, capability, resources and constraints in that order."
+    },
+    {
+      "id": "F004",
+      "topic": "State and change",
+      "kind": "definition",
+      "title": "Reduced state",
+      "latex": "s=(r,g,P,a,b)",
+      "description": "Track representation, generator quality, reachable set, alignment and budget."
+    },
+    {
+      "id": "F005",
+      "topic": "State and change",
+      "kind": "definition",
+      "title": "State increment",
+      "latex": "\\Delta s_t=s_{t+1}-s_t",
+      "description": "Use a state space with subtraction."
+    },
+    {
+      "id": "F006",
+      "topic": "State and change",
+      "kind": "condition",
+      "title": "Preserved quantity",
+      "latex": "I(s_{t+1})=I(s_t)",
+      "description": "An update preserves the chosen observable I."
+    },
+    {
+      "id": "F007",
+      "topic": "State and change",
+      "kind": "definition",
+      "title": "Net change",
+      "latex": "\\Delta y=y_{\\mathrm{end}}-y_{\\mathrm{start}}",
+      "description": "Compare endpoints of the same scalar measurement."
+    },
+    {
+      "id": "F008",
+      "topic": "State and change",
+      "kind": "model",
+      "title": "Generator quality",
+      "latex": "g=f(\\eta,k,a,u)",
+      "description": "Inputs are efficiency, compression, accessibility and transferability. The function remains unspecified."
+    },
+    {
+      "id": "F009",
+      "topic": "State and change",
+      "kind": "condition",
+      "title": "Adoption scales",
+      "latex": "0\\le a\\le 1\\quad\\text{or}\\quad 0\\le a\\le g",
+      "description": "Use a fraction or an amount bounded by available capacity g. These are alternative conventions."
+    },
+    {
+      "id": "F010",
+      "topic": "State and change",
+      "kind": "condition",
+      "title": "Execution gate",
+      "latex": "0\\le x\\le 1",
+      "description": "Zero execution blocks propagation of a proposed change in this model."
+    },
+    {
+      "id": "F011",
+      "topic": "State and change",
+      "kind": "model",
+      "title": "Capability function",
+      "latex": "c=f(p,b)",
+      "description": "The reachable frontier p and resource budget b are inputs."
+    },
+    {
+      "id": "F012",
+      "topic": "State and change",
+      "kind": "model",
+      "title": "Additive update",
+      "latex": "y_{t+1}=y_t+\\Delta y_t",
+      "description": "Represent a change in a scalar component as an increment."
+    },
+    {
+      "id": "F013",
+      "topic": "State and change",
+      "kind": "model",
+      "title": "Observation pipeline",
+      "latex": "m_t=R(O(x_t))",
+      "description": "The observation map O is followed by a representation map R."
+    },
+    {
+      "id": "F014",
+      "topic": "State and change",
+      "kind": "model",
+      "title": "Action selection",
+      "latex": "u_t=G(m_t)",
+      "description": "The generator maps the current model to an action."
+    },
+    {
+      "id": "F015",
+      "topic": "State and change",
+      "kind": "model",
+      "title": "Budgeted capability",
+      "latex": "c_t=f(G,m_t,b_t)",
+      "description": "Evaluate a generator with a model and a budget."
+    },
+    {
+      "id": "F016",
+      "topic": "State and change",
+      "kind": "definition",
+      "title": "Prediction discrepancy",
+      "latex": "e_t=d(\\hat y_t,y_t)",
+      "description": "Compare a prediction with the observed value using a specified discrepancy."
+    },
+    {
+      "id": "F017",
+      "topic": "State and change",
+      "kind": "model",
+      "title": "Two update rules",
+      "latex": "m_{t+1}=F(m_t,e_t),\\quad g_{t+1}=U(g_t,e_t)",
+      "description": "The model and generator can respond differently to the same error."
+    },
+    {
+      "id": "F018",
+      "topic": "State and change",
+      "kind": "model",
+      "title": "Coupled update",
+      "latex": "r'=R(e),\\quad g'=U(g,e),\\quad P'=T(r',g'),\\quad a'=A(s),\\quad b'=B(s)",
+      "description": "The reachable set uses the updated representation and generator. Alignment and budget use the preceding state."
+    },
+    {
+      "id": "F019",
+      "topic": "State and change",
+      "kind": "model",
+      "title": "Controlled increment",
+      "latex": "s_{t+1}=s_t+D(g_t,e_t,a_t)",
+      "description": "The increment depends on generator, environment and control variables."
+    },
+    {
+      "id": "F020",
+      "topic": "Reachability and rates",
+      "kind": "definition",
+      "title": "Reachable set",
+      "latex": "P_t\\subseteq S,\\quad p_t=\\lvert P_t\\rvert",
+      "description": "Count reachable states in a finite state space."
+    },
+    {
+      "id": "F021",
+      "topic": "Reachability and rates",
+      "kind": "definition",
+      "title": "Frontier growth",
+      "latex": "\\Delta p_t=\\lvert P_{t+1}\\rvert-\\lvert P_t\\rvert",
+      "description": "Net size change can conceal replacement of old states."
+    },
+    {
+      "id": "F022",
+      "topic": "Reachability and rates",
+      "kind": "score",
+      "title": "Expansion efficiency",
+      "latex": "\\eta=\\Delta p/b",
+      "description": "Measure net gain in reachable states per positive resource budget."
+    },
+    {
+      "id": "F023",
+      "topic": "Reachability and rates",
+      "kind": "score",
+      "title": "Transformations per description unit",
+      "latex": "d=N/L",
+      "description": "N counts reachable transformations and L is positive representation complexity."
+    },
+    {
+      "id": "F024",
+      "topic": "Reachability and rates",
+      "kind": "score",
+      "title": "Search yield",
+      "latex": "\\eta=n/c",
+      "description": "Count useful states discovered per positive search cost."
+    },
+    {
+      "id": "F025",
+      "topic": "Reachability and rates",
+      "kind": "score",
+      "title": "Adaptation density",
+      "latex": "d=u/b",
+      "description": "Divide a specified amount of adaptive change by positive resources spent."
+    },
+    {
+      "id": "F026",
+      "topic": "Reachability and rates",
+      "kind": "score",
+      "title": "Capability efficiency",
+      "latex": "\\eta=\\Delta c/C",
+      "description": "C is positive total cost over the interval."
+    },
+    {
+      "id": "F027",
+      "topic": "Reachability and rates",
+      "kind": "definition",
+      "title": "Discrete velocity and acceleration",
+      "latex": "v_t=(y_{t+1}-y_t)/h,\\quad a_t=(v_{t+1}-v_t)/h",
+      "description": "Use equal time steps of length h greater than zero."
+    },
+    {
+      "id": "F028",
+      "topic": "Reachability and rates",
+      "kind": "definition",
+      "title": "Continuous rates",
+      "latex": "v=c'(t),\\quad a=c''(t)",
+      "description": "Requires a twice differentiable capability curve."
+    },
+    {
+      "id": "F029",
+      "topic": "Reachability and rates",
+      "kind": "definition",
+      "title": "Generator change rate",
+      "latex": "\\omega=g'(t),\\quad \\widehat\\omega=\\Delta g/h",
+      "description": "The second expression is a finite difference estimate over a positive time step."
+    },
+    {
+      "id": "F030",
+      "topic": "Reachability and rates",
+      "kind": "score",
+      "title": "Frontier increment proxy",
+      "latex": "q_t=(\\Delta p_{t+1}-\\Delta p_t)/h",
+      "description": "Compare successive increments per time step. This proxy uses one division by h."
+    },
+    {
+      "id": "F031",
+      "topic": "Reachability and rates",
+      "kind": "score",
+      "title": "Relative second difference",
+      "latex": "\\rho=\\Delta^2 c_A/\\Delta^2 c_B",
+      "description": "Compare matched time grids. The denominator must be nonzero and its sign matters."
+    },
+    {
+      "id": "F032",
+      "topic": "Reachability and rates",
+      "kind": "score",
+      "title": "Improvement ratio",
+      "latex": "r=u/v",
+      "description": "Divide improvement generated by a positive amount consumed in comparable units."
+    },
+    {
+      "id": "F033",
+      "topic": "Reachability and rates",
+      "kind": "model",
+      "title": "Bottleneck rate",
+      "latex": "v=\\min(v_1,v_2,v_3,v_4)",
+      "description": "Use four serial stages with rates in common units. One example is discovery, transmission, adoption and implementation."
+    },
+    {
+      "id": "F034",
+      "topic": "Reachability and rates",
+      "kind": "model",
+      "title": "Net growth",
+      "latex": "c'(t)=g(t)-b(t)",
+      "description": "Generation and constraints contribute opposing rates."
+    },
+    {
+      "id": "F035",
+      "topic": "Reachability and rates",
+      "kind": "condition",
+      "title": "Accelerating expansion",
+      "latex": "v_t=\\Delta p_t/h,\\quad v_{t+1}>v_t",
+      "description": "Test whether the expansion rate increases across equal intervals."
+    },
+    {
+      "id": "F036",
+      "topic": "Reachability and rates",
+      "kind": "conjecture",
+      "title": "Temporal ordering",
+      "latex": "t_g<t_a<t_c",
+      "description": "A change in the generator is proposed to precede acceleration, which precedes a detectable capability gain."
+    },
+    {
+      "id": "F037",
+      "topic": "Reachability and rates",
+      "kind": "conjecture",
+      "title": "Mediated gains",
+      "latex": "\\Delta g>0\\Rightarrow\\Delta p>0\\Rightarrow\\Delta c>0",
+      "description": "Assume model agreement remains high. Each proposed implication needs a separate test."
+    },
+    {
+      "id": "F038",
+      "topic": "Reachability and rates",
+      "kind": "condition",
+      "title": "Equal levels with different slopes",
+      "latex": "c_1(t)=c_2(t),\\quad c_1'(t)\\ne c_2'(t)",
+      "description": "Match two systems at an instant and compare their rates."
+    },
+    {
+      "id": "F039",
+      "topic": "Representation and influence",
+      "kind": "condition",
+      "title": "Transformation invariance",
+      "latex": "I(T(x))=I(x)",
+      "description": "The selected measurement is unchanged by a transformation."
+    },
+    {
+      "id": "F040",
+      "topic": "Representation and influence",
+      "kind": "model",
+      "title": "Two-part description length",
+      "latex": "m^*\\in\\arg\\min_m[L(m)+L(x\\mid m)]",
+      "description": "Choose an attainable minimum of the combined lengths for a model and its residual data."
+    },
+    {
+      "id": "F041",
+      "topic": "Representation and influence",
+      "kind": "score",
+      "title": "Description efficiency",
+      "latex": "\\eta=Q/L",
+      "description": "Q measures predictive or explanatory utility and L is positive description length."
+    },
+    {
+      "id": "F042",
+      "topic": "Representation and influence",
+      "kind": "score",
+      "title": "Reconstruction efficiency",
+      "latex": "\\eta=R/B",
+      "description": "R measures reconstruction quality and B is positive storage cost."
+    },
+    {
+      "id": "F043",
+      "topic": "Representation and influence",
+      "kind": "score",
+      "title": "Multiplicative fitness",
+      "latex": "F=pks/L",
+      "description": "Combine prediction, compression and consistency scores and divide by positive complexity."
+    },
+    {
+      "id": "F044",
+      "topic": "Representation and influence",
+      "kind": "score",
+      "title": "Representation selection",
+      "latex": "S(r)=p(r)+k(r)+t(r)+v(r),\\quad r^*\\in\\arg\\max_r S(r)",
+      "description": "Sum prediction, compression, transfer and causal validity on chosen scales. A maximizer must exist."
+    },
+    {
+      "id": "F045",
+      "topic": "Representation and influence",
+      "kind": "condition",
+      "title": "Compression without predictive loss",
+      "latex": "L_2<L_1,\\quad Q_2\\ge Q_1",
+      "description": "Compare both representations on the same prediction task."
+    },
+    {
+      "id": "F046",
+      "topic": "Representation and influence",
+      "kind": "condition",
+      "title": "Low-dimensional approximation",
+      "latex": "\\dim R\\ll\\dim X,\\quad Q(R)\\approx Q(X)",
+      "description": "The dimension reduction and score tolerances must be specified for a test."
+    },
+    {
+      "id": "F047",
+      "topic": "Representation and influence",
+      "kind": "definition",
+      "title": "Potential outcome contrast",
+      "latex": "\\tau=Y(1)-Y(0)",
+      "description": "Compare two potential outcomes for the same target. This alone gives no identification procedure."
+    },
+    {
+      "id": "F048",
+      "topic": "Representation and influence",
+      "kind": "score",
+      "title": "Distributional separation",
+      "latex": "D_{\\mathrm{KL}}(P_1\\Vert P_0)",
+      "description": "Compare distributions over the same outcome space under two conditions. A conditional comparison alone does not establish a causal effect."
+    },
+    {
+      "id": "F049",
+      "topic": "Representation and influence",
+      "kind": "score",
+      "title": "Pairwise model divergence",
+      "latex": "d_{ij}=D_{\\mathrm{KL}}(P_i\\Vert P_j)",
+      "description": "Compare two model distributions in a specified direction."
+    },
+    {
+      "id": "F050",
+      "topic": "Representation and influence",
+      "kind": "score",
+      "title": "Replacement sensitivity",
+      "latex": "\\Delta=d(F_s,F_{s'})",
+      "description": "Measure the distance between futures under two alternative components."
+    },
+    {
+      "id": "F051",
+      "topic": "Representation and influence",
+      "kind": "definition",
+      "title": "Opposing contributions",
+      "latex": "\\phi=\\phi_+-\\phi_-,\\quad z=(\\phi_+,\\phi_-)",
+      "description": "Keep both expansion and constraint components alongside their net difference."
+    },
+    {
+      "id": "F052",
+      "topic": "Representation and influence",
+      "kind": "definition",
+      "title": "Influence rate",
+      "latex": "v=\\Delta\\phi/h",
+      "description": "Measure change in influence over a positive duration h."
+    },
+    {
+      "id": "F053",
+      "topic": "Representation and influence",
+      "kind": "model",
+      "title": "Accumulated influence",
+      "latex": "\\Phi(t)=\\int_0^t v(u)D(u)\\,du",
+      "description": "Weight a rate by a dependency factor and assume their product is integrable."
+    },
+    {
+      "id": "F054",
+      "topic": "Representation and influence",
+      "kind": "score",
+      "title": "Agreement from discrepancy",
+      "latex": "a=1-D(m,x)",
+      "description": "If a unit interval score is desired, first choose a discrepancy in the unit interval."
+    },
+    {
+      "id": "F055",
+      "topic": "Representation and influence",
+      "kind": "condition",
+      "title": "Declining discrepancy",
+      "latex": "D'(t)<0",
+      "description": "A local target for a differentiable error signal."
+    },
+    {
+      "id": "F056",
+      "topic": "Representation and influence",
+      "kind": "definition",
+      "title": "Capability gap",
+      "latex": "d=c-a",
+      "description": "Compare capability and alignment only on compatible scales."
+    },
+    {
+      "id": "F057",
+      "topic": "Representation and influence",
+      "kind": "condition",
+      "title": "Tracking growth",
+      "latex": "a'(t)\\ge c'(t)",
+      "description": "A proposed constraint on relative rates under compatible scaling."
+    },
+    {
+      "id": "F058",
+      "topic": "Representation and influence",
+      "kind": "condition",
+      "title": "Minimum agreement gate",
+      "latex": "\\Delta g>0\\Rightarrow a\\ge a_{\\min}",
+      "description": "A proposed acceptance condition for generator improvements."
+    },
+    {
+      "id": "F059",
+      "topic": "Representation and influence",
+      "kind": "condition",
+      "title": "Directional agreement",
+      "latex": "u\\cdot v>0",
+      "description": "Require a positive inner product between a change vector and a target direction."
+    },
+    {
+      "id": "F060",
+      "topic": "Representation and influence",
+      "kind": "score",
+      "title": "Weighted capability",
+      "latex": "c^*=ca",
+      "description": "Weight capability by an alignment factor."
+    },
+    {
+      "id": "F061",
+      "topic": "Representation and influence",
+      "kind": "score",
+      "title": "Multiplicative progress",
+      "latex": "p=rgva",
+      "description": "Multiply representation quality, generator improvement, propagation rate and alignment on specified scales."
+    },
+    {
+      "id": "F062",
+      "topic": "Representation and influence",
+      "kind": "score",
+      "title": "Risk proxy",
+      "latex": "q=cvm",
+      "description": "Combine capability, speed and misalignment. Calibration would be needed to interpret this as risk."
+    },
+    {
+      "id": "F063",
+      "topic": "Representation and influence",
+      "kind": "score",
+      "title": "Weighted expansion",
+      "latex": "J=\\Delta p\\,a\\,\\phi/h",
+      "description": "Weight frontier growth per positive time interval by alignment and influence."
+    },
+    {
+      "id": "F064",
+      "topic": "Representation and influence",
+      "kind": "conjecture",
+      "title": "Collective advantage",
+      "latex": "c_{\\mathrm{group}}>\\sum_i c_i",
+      "description": "This comparison requires a common additive performance scale and matched resources."
+    },
+    {
+      "id": "F065",
+      "topic": "Representation and influence",
+      "kind": "model",
+      "title": "Additive contributions",
+      "latex": "g=g_1+g_2+g_{12}",
+      "description": "Include a separate interaction contribution alongside two individual terms."
+    },
+    {
+      "id": "F066",
+      "topic": "Decisions and evidence",
+      "kind": "definition",
+      "title": "Marginal returns",
+      "latex": "m_1=\\partial V/\\partial b_1,\\quad m_2=\\partial V/\\partial b_2",
+      "description": "Differentiate a value function with respect to exploration and exploitation budgets measured in the same units."
+    },
+    {
+      "id": "F067",
+      "topic": "Decisions and evidence",
+      "kind": "model",
+      "title": "Local allocation rule",
+      "latex": "m_1>m_2\\Rightarrow\\Delta b_1>0,\\quad m_2>m_1\\Rightarrow\\Delta b_2>0",
+      "description": "Increase allocation to the higher marginal return when feasible. Ties are unspecified."
+    },
+    {
+      "id": "F068",
+      "topic": "Decisions and evidence",
+      "kind": "conjecture",
+      "title": "Adaptive allocation",
+      "latex": "V_{\\mathrm{switch}}>\\max(V_{\\mathrm{explore}},V_{\\mathrm{exploit}})",
+      "description": "Compare performance against single-mode policies on changing held-out tasks under equal budgets."
+    },
+    {
+      "id": "F069",
+      "topic": "Decisions and evidence",
+      "kind": "definition",
+      "title": "Group evidence",
+      "latex": "u_g^\\pm=\\max_{i\\in G_g^\\pm}(s_i r_i)",
+      "description": "Take the strongest reliability-weighted item of each sign within a group. In this restatement a missing sign contributes zero."
+    },
+    {
+      "id": "F070",
+      "topic": "Decisions and evidence",
+      "kind": "definition",
+      "title": "Weighted evidence totals",
+      "latex": "P=\\sum_g u_g^+,\\quad N=\\lambda\\sum_g u_g^-",
+      "description": "Use nonnegative strengths, reliabilities and contradiction penalty."
+    },
+    {
+      "id": "F071",
+      "topic": "Decisions and evidence",
+      "kind": "score",
+      "title": "Evidence balance",
+      "latex": "f=(P-N)/(P+N),\\quad -1\\le f\\le 1",
+      "description": "Require nonnegative totals with positive sum. Keep missing evidence separate. This score is not a probability."
+    },
+    {
+      "id": "F072",
+      "topic": "Decisions and evidence",
+      "kind": "score",
+      "title": "Probe priority",
+      "latex": "q=v/c",
+      "description": "Divide estimated diagnostic value by positive acquisition cost."
+    },
+    {
+      "id": "F073",
+      "topic": "Decisions and evidence",
+      "kind": "model",
+      "title": "Repeated cost",
+      "latex": "C=s+tw+nr",
+      "description": "Add setup cost, t periods at cost w each and n restarts at cost r each."
+    },
+    {
+      "id": "F074",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Scale conversion",
+      "latex": "(x',y')=(k/s)(x,y)",
+      "description": "Convert offsets with a shared factor k and a positive destination scale s."
+    },
+    {
+      "id": "F075",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Proportional inset",
+      "latex": "(\\delta_x,\\delta_y)=(fw,fh)",
+      "description": "Use a common inset fraction f on width w and height h."
+    },
+    {
+      "id": "F076",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Equal gaps",
+      "latex": "g=(L-nw)/(n-1)",
+      "description": "Place n equal segments of width w in total length L with n greater than one. Negative gaps indicate overlap."
+    },
+    {
+      "id": "F077",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Nested scaling",
+      "latex": "s_{\\mathrm{eff}}=s_{\\mathrm{local}}s_{\\mathrm{parent}}",
+      "description": "Use the effective parent scale and unit scale at the root before local scaling."
+    },
+    {
+      "id": "F078",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Anchor conversion",
+      "latex": "x=(x_0+u w_0)s_0/s_1+d-v w_1",
+      "description": "Align fractions u and v of two intervals using positive scales and target offset d."
+    },
+    {
+      "id": "F079",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Decimal rounding",
+      "latex": "q_h(x)=h\\lfloor x/h+1/2\\rfloor",
+      "description": "For a positive step h, ties go toward positive infinity."
+    },
+    {
+      "id": "F080",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Binary spacing",
+      "latex": "h=2^{\\lfloor\\log_2 x\\rfloor-23}",
+      "description": "Spacing model for positive normal binary32 values within one exponent bin."
+    },
+    {
+      "id": "F081",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Nearest even grid point",
+      "latex": "q_h(x)=h\\,\\operatorname{roundEven}(x/h)",
+      "description": "Choose the nearest integer grid index, breaking exact ties toward the even index."
+    },
+    {
+      "id": "F082",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Saturated fraction",
+      "latex": "f=\\min(1,x/m)",
+      "description": "Use nonnegative x and positive m."
+    },
+    {
+      "id": "F083",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Multiplicative recurrence",
+      "latex": "x_{t+1}=(16807x_t)\\bmod m",
+      "description": "A deterministic sequence with positive integer modulus m."
+    },
+    {
+      "id": "F084",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Initial weight scale",
+      "latex": "s=\\sqrt{6/(n_{\\mathrm{in}}+n_{\\mathrm{out}})},\\quad w=s(2u-1)",
+      "description": "Use positive layer widths and a draw u in the unit interval."
+    },
+    {
+      "id": "F085",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Logistic function",
+      "latex": "\\sigma(x)=\\begin{cases}1/(1+e^{-x})&x\\ge0\\\\e^x/(1+e^x)&x<0\\end{cases}",
+      "description": "Choose the branch that avoids a large positive exponent."
+    },
+    {
+      "id": "F086",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Saturating activation",
+      "latex": "f(x)=\\begin{cases}-1&x<-20\\\\(e^{2x}-1)/(e^{2x}+1)&-20\\le x\\le20\\\\1&x>20\\end{cases}",
+      "description": "A clipped implementation of the hyperbolic tangent."
+    },
+    {
+      "id": "F087",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Two-layer predictor",
+      "latex": "h=f(Wx+b),\\quad p=\\sigma(Vh+c)",
+      "description": "Apply the hidden activation and output logistic function componentwise."
+    },
+    {
+      "id": "F088",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Linear predictor",
+      "latex": "p=\\sigma(Wx+b)",
+      "description": "Apply the logistic function directly to affine scores."
+    },
+    {
+      "id": "F089",
+      "topic": "Numerical methods",
+      "kind": "algorithm",
+      "title": "Smoothed frequency",
+      "latex": "\\hat p=(k+1)/(n+2)",
+      "description": "Use k positive observations out of n trials with zero through n successes."
+    }
+  ]
+}
