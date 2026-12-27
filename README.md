@@ -2,6 +2,19 @@
 
 Liquid Wood Labs · 27 December 2026
 
+**How does changing a system change what it can do next?** Two systems can give the same answer today and face very different costs when the question changes.
+
+## A ten-minute tour
+
+1. [Read the synthesis](SYNTHESIS.md) for a worked example, experimental results and claims that failed.
+2. [Compare the concepts](CONCEPTS.md) to see what each project means by sufficiency, reach and repair.
+3. [Trace the dependencies](DEPENDENCIES.md) to distinguish deductions from analogies.
+4. [Explore the open problems](OPEN_PROBLEMS.md) for questions and tests that could settle them.
+
+The guides interpret selected sources. The original statements, formulas and candidate passages remain separate collections.
+
+## Source statements
+
 [Browse the 72 statements](catalog/README.md) · [Read the JSON](catalog/results.json) · [Run the battery example](battery/README.md)
 
 This catalog collects mathematical statements from seven research repositories. Each entry has a stable ID, an excerpt and a link to the exact lines in the source commit.
@@ -18,9 +31,9 @@ The F series collects definitions, scores, models, conditions, conjectures and a
 
 ## Explore beyond the catalog
 
-[Public source inventory](inventory/README.md) · [Machine index](inventory/index.json)
+[Inventory index](inventory/index.json) · [Search script](inventory/find.py)
 
-Search 15,463 candidate passages by repository, tag or file path. They include definitions, formulas, possible counterexamples, conjectures, derivations, implementations and measurements. The original 72 entries are unchanged. The wider search includes unreviewed and repeated passages.
+Search 15,463 candidate passages across 75 public repositories (76 snapshots, including a historical Hexcore snapshot) by repository, tag or file path. They include definitions, formulas, possible counterexamples, conjectures, derivations, implementations and measurements. The original 72 entries are unchanged. The wider search includes unreviewed and repeated passages.
 
 Run `python3 inventory/find.py --tag definition --repo opencore` to print the matching source links.
 
