@@ -20,7 +20,7 @@ Read words left to right. $CD$ means charge, then drain. The empty word $\vareps
 
 Write a function as a triple listing its outputs from levels 0, 1 and 2, in that order. For example, $CD$ sends 0 to 0, 1 to 1 and 2 to 1. Reversing the order gives a different function.
 
-| ID in [table.json](examples/table.json) | Shortest word | Output triple |
+| ID in [table.json](../examples/table.json) | Shortest word | Output triple |
 |---:|:---:|:---:|
 | 0 | $\varepsilon$ | (0, 1, 2) |
 | 1 | C | (1, 2, 2) |
@@ -45,7 +45,7 @@ That gives at most $3+4+1=8$. The table exhibits all eight. This proves the coun
 
 ## 2. The general construction
 
-A [world](examples/battery.json) is a deterministic **Moore machine** with every state available as a starting point. Let $S$ be its finite state set, $A$ its button alphabet, $o:S\to Y$ its output function and $\delta_a:S\to S$ the transition for button $a$. The set $A^*$ contains all finite words. Define
+A [world](../examples/battery.json) is a deterministic **Moore machine** with every state available as a starting point. Let $S$ be its finite state set, $A$ its button alphabet, $o:S\to Y$ its output function and $\delta_a:S\to S$ the transition for button $a$. The set $A^*$ contains all finite words. Define
 
 $$
 \delta_\varepsilon=\mathrm{id}_S,\qquad
@@ -70,7 +70,7 @@ $$
 
 ### Word equivalence and the transition monoid
 
-The induced map of a word is $T_w:Q\to Q$. For words $u,v$ the [query](examples/law.json) asks whether
+The induced map of a word is $T_w:Q\to Q$. For words $u,v$ the [query](../examples/law.json) asks whether
 
 $$
 T_u=T_v \iff \forall s\in S,\ \forall z\in A^*,\quad
@@ -79,7 +79,7 @@ $$
 
 **Proof.** Equality of maps means their endpoints from each start are in the same class. Expanding the definition of a class gives exactly the right side. Conversely, a difference in maps gives a starting class where the endpoints differ. Pick a raw state in it. The two endpoint classes have a distinguishing continuation $z$, yielding the checkable witness returned by the program.
 
-The [trap](examples/trap.json) illustrates why $z$ matters. $DD$ and $DDC$ both leave the light off from every start. Append $C$ and only the second lights up. Readings during the original words are outside this definition.
+The [trap](../examples/trap.json) illustrates why $z$ matters. $DD$ and $DDC$ both leave the light off from every start. Append $C$ and only the second lights up. Readings during the original words are outside this definition.
 
 The maps form a **monoid**, a set with associative multiplication and an identity. Use execution order for multiplication, $f\cdot g=g\circ f$. Then $T_{uv}=T_u\cdot T_v$ and $T_\varepsilon$ is the identity. Equal maps can be substituted inside any prefix and suffix. Equivalently, the monoid is the set of words modulo this equality, with concatenation as multiplication.
 
@@ -90,7 +90,7 @@ For $k$ classes there are at most $k^k$ functions. Starting from the identity, a
 | Mathematics | JSON or Python |
 |---|---|
 | $o,\delta_a$ | World `see`, `do[a]` |
-| $s\mapsto[s]$ | [partition](math2.py), table `classes` |
+| $s\mapsto[s]$ | [partition](model.py), table `classes` |
 | $\bar o,T_a$ | Table `see`, `step[a]` |
 | $T_w$ and a shortest word for it | `maps[i]`, `words[i]` |
 | Right multiplication by $T_a$ | `append[i][a]` |

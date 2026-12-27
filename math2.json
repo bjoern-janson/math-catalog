@@ -1,17 +1,17 @@
 {
-  "project": "math2-for-dummies",
+  "project": "math-catalog",
   "version": "0.1.0",
   "lab": "Liquid Wood Labs",
   "catalog": "catalog/results.json",
   "mathematics": {
-    "reference": "MATHEMATICS.md",
+    "reference": "battery/MATHEMATICS.md",
     "model": "deterministic Moore machine with all starts allowed",
     "state_reduction": "partition refinement by observational equivalence",
     "word_algebra": "transition monoid of the minimized machine",
     "product": "execute left then right",
     "normal_form_order": "shortlex"
   },
-  "status": "finite executable prototype",
+  "status": "catalog with a finite executable example",
   "question": "Which distinctions must survive every future experiment?",
   "entry": ["python3", "math2.py"],
   "runtime": "Python >=3.10, standard library",
@@ -44,8 +44,8 @@
     "append": "effect -> action -> effect",
     "effect_of_empty_word": 0,
     "scope": "validate against original world on every load",
-    "checker": "check.py",
-    "trusted": ["Python runtime", "world parser", "check.py", "query evaluator"],
+    "checker": "battery/check.py",
+    "trusted": ["Python runtime", "world parser", "battery/check.py", "query evaluator"],
     "formal_proof_assistant": false
   },
   "operations": [
@@ -56,7 +56,7 @@
   "validation": {
     "test": ["python3", "-m", "unittest", "-v"],
     "replay": ["python3", "experiment.py"],
-    "records": "results.json",
+    "records": "battery/results.json",
     "control": "examples/visible.json",
     "reject_if": ["raw replay disagrees", "a witness fails", "a false merge passes checking"],
     "unresolved": ["end-to-end cost advantage", "transfer", "automatic choice of primitives"]

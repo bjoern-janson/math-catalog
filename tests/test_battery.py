@@ -3,9 +3,9 @@ import itertools
 import random
 import unittest
 
-from check import check
-from math2 import compare, compile_world, load, normal
-from experiment import run
+from battery.check import check
+from battery.model import compare, compile_world, load, normal
+from battery.experiment import run
 
 
 def play(w, start, word):
@@ -93,5 +93,5 @@ class Tests(unittest.TestCase):
                         self.assertNotEqual(*out)
 
     def test_replay(self):
-        for name, record in load("results.json").items():
+        for name, record in load("battery/results.json").items():
             self.assertEqual(run(load("examples/"+name+".json")), record)

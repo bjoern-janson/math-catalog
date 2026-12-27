@@ -1,5 +1,5 @@
 """Certificate checker. Uses only the input parser's world constraints."""
-from math2 import require, validate
+from .model import require, validate
 
 
 def vector(row, n, bound=None):

@@ -1,6 +1,6 @@
 # Mathematical results · 27 December 2026
 
-[Machine-readable catalog with source excerpts](results.json) · [Back to Math 2](../README.md)
+[Machine-readable catalog with source excerpts](results.json) · [Back to Math Catalog](../README.md)
 
 72 entries from seven repositories. Each ID links to the original passage at a fixed commit. The JSON preserves the source text, including any proof material within the excerpt. Follow the source link for assumptions and surrounding definitions.
 
