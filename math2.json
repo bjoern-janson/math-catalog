@@ -2,6 +2,7 @@
   "project": "math2-for-dummies",
   "version": "0.1.0",
   "lab": "Liquid Wood Labs",
+  "catalog": "catalog/results.json",
   "mathematics": {
     "reference": "MATHEMATICS.md",
     "model": "deterministic Moore machine with all starts allowed",

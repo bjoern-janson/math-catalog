@@ -2,6 +2,8 @@
 
 Liquid Wood Labs · Prototype 0.1 · 27 December 2026
 
+[Mathematical results catalog](catalog/README.md) · 72 entries from seven repositories · [JSON excerpts](catalog/results.json)
+
 **When do two sequences of actions have the same effect?**
 
 This is a worked example of **Moore machine minimization** and **transformation monoids**. The first step identifies states that no future button sequence can distinguish. The second lists the functions those sequences produce on the remaining states.
