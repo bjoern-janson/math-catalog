@@ -1,0 +1,153 @@
+{
+  "append": [
+    {
+      "charge": 1,
+      "drain": 2,
+      "paint": 0
+    },
+    {
+      "charge": 3,
+      "drain": 4,
+      "paint": 1
+    },
+    {
+      "charge": 5,
+      "drain": 6,
+      "paint": 2
+    },
+    {
+      "charge": 3,
+      "drain": 7,
+      "paint": 3
+    },
+    {
+      "charge": 1,
+      "drain": 6,
+      "paint": 4
+    },
+    {
+      "charge": 3,
+      "drain": 2,
+      "paint": 5
+    },
+    {
+      "charge": 7,
+      "drain": 6,
+      "paint": 6
+    },
+    {
+      "charge": 3,
+      "drain": 6,
+      "paint": 7
+    }
+  ],
+  "classes": [
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2,
+    0,
+    1,
+    2
+  ],
+  "format": "m2.table/1",
+  "maps": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "see": [
+    0,
+    0,
+    1
+  ],
+  "step": {
+    "charge": [
+      1,
+      2,
+      2
+    ],
+    "drain": [
+      0,
+      0,
+      1
+    ],
+    "paint": [
+      0,
+      1,
+      2
+    ]
+  },
+  "words": [
+    [],
+    [
+      "charge"
+    ],
+    [
+      "drain"
+    ],
+    [
+      "charge",
+      "charge"
+    ],
+    [
+      "charge",
+      "drain"
+    ],
+    [
+      "drain",
+      "charge"
+    ],
+    [
+      "drain",
+      "drain"
+    ],
+    [
+      "charge",
+      "charge",
+      "drain"
+    ]
+  ]
+}

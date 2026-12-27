@@ -1,0 +1,55 @@
+{
+  "project": "math2-for-dummies",
+  "version": "0.1.0",
+  "lab": "Liquid Wood Labs",
+  "status": "finite executable prototype",
+  "question": "Which distinctions must survive every future experiment?",
+  "entry": ["python3", "math2.py"],
+  "runtime": "Python >=3.10, standard library",
+  "input": {
+    "format": "m2.world/1",
+    "states": "indices 0..len(see)-1",
+    "see": "integer label per state",
+    "do": "nonempty action name -> next state per state",
+    "limits": {"states": 128, "actions": 16, "default_effects": 512},
+    "example": "examples/battery.json"
+  },
+  "language": {
+    "term": "array of action names executed left to right",
+    "identity": [],
+    "compose": "array concatenation",
+    "query": {"left": ["charge", "paint"], "right": ["charge"]},
+    "equal": "for every start and every finite suffix, final observations agree",
+    "counterexample": ["start", "suffix", "outputs"],
+    "normal_form": "shortest word, ties by lexicographic action sequence",
+    "inference": "replace either side of a checked equality inside any word in the same world"
+  },
+  "certificate": {
+    "format": "m2.table/1",
+    "example": "examples/table.json",
+    "classes": "state -> class",
+    "see": "class -> observation",
+    "step": "action -> class -> class",
+    "maps": "effect -> class -> class",
+    "words": "effect -> normal form",
+    "append": "effect -> action -> effect",
+    "effect_of_empty_word": 0,
+    "scope": "validate against original world on every load",
+    "checker": "check.py",
+    "trusted": ["Python runtime", "world parser", "check.py", "query evaluator"],
+    "formal_proof_assistant": false
+  },
+  "operations": [
+    ["compile", "WORLD", "optional_effect_limit"],
+    ["check", "WORLD", "TABLE"],
+    ["ask", "WORLD", "TABLE", "QUERY"]
+  ],
+  "validation": {
+    "test": ["python3", "-m", "unittest", "-v"],
+    "replay": ["python3", "experiment.py"],
+    "records": "results.json",
+    "control": "examples/visible.json",
+    "reject_if": ["raw replay disagrees", "a witness fails", "a false merge passes checking"],
+    "unresolved": ["end-to-end cost advantage", "transfer", "automatic choice of primitives"]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "battery": {
+    "canonical_table_bytes": 617,
+    "classes": 3,
+    "effects": 8,
+    "effects_used": 8,
+    "length": 6,
+    "raw_endpoints_checked": 8748,
+    "raw_states": 12,
+    "transition_reads": {
+      "compiled": 4374,
+      "compiled_shared_prefix": 1092,
+      "extra_check_composition": 72,
+      "extra_compile_after_partition": 72,
+      "raw_all_starts": 52488,
+      "reduced_direct": 13122,
+      "reduced_shared_prefix": 3276
+    },
+    "words": 729
+  },
+  "visible": {
+    "canonical_table_bytes": 3160,
+    "classes": 12,
+    "effects": 32,
+    "effects_used": 21,
+    "length": 6,
+    "raw_endpoints_checked": 8748,
+    "raw_states": 12,
+    "transition_reads": {
+      "compiled": 4374,
+      "compiled_shared_prefix": 1092,
+      "extra_check_composition": 1152,
+      "extra_compile_after_partition": 1152,
+      "raw_all_starts": 52488,
+      "reduced_direct": 52488,
+      "reduced_shared_prefix": 13104
+    },
+    "words": 729
+  }
+}
