@@ -2,11 +2,11 @@
 
 Liquid Wood Labs · Prototype 0.1 · 27 December 2026
 
-**What would a machine invent a number for?**
+**When do two sequences of actions have the same effect?**
 
-Give it a battery, three buttons and a light. Let it invent one ID for each genuinely different thing a sequence of button presses can do. Then let it calculate with those IDs.
+This is a worked example of **Moore machine minimization** and **transformation monoids**. The first step identifies states that no future button sequence can distinguish. The second lists the functions those sequences produce on the remaining states.
 
-[Machine entry point](math2.json) · [World](examples/battery.json) · [Derived vocabulary](examples/table.json) · [Results](results.json)
+[Read the mathematics and proofs](MATHEMATICS.md) · [Machine entry point](math2.json) · [World](examples/battery.json) · [Function table](examples/table.json) · [Results](results.json)
 
 ## The first surprise
 
@@ -43,14 +43,14 @@ python3 experiment.py
 
 The three answers are true, false, false. For the trap, start at state 0, run either side and press charge once more. One light stays off and the other turns on. A rejected request writes a JSON error to stderr and exits with status 1. Budget exhaustion gives no verdict.
 
-## A tiny mathematics
+## The algorithm
 
 The fixed primitives are observation, action and succession. The machine chooses the distinctions and the vocabulary. Equality depends on what the observer can ever learn. The observer and allowed actions are supplied by the experimenter.
 
-1. **Objects.** Group states by current reading. Split a group whenever some button sends its members into different groups. Repeat until stable.
+1. **State minimization.** Group states by current reading. Split a group whenever some button sends its members into different groups. Repeat until stable.
 2. **Expressions.** A list of actions runs left to right. The empty list does nothing. Joining lists composes their effects.
 3. **Equality.** Two expressions agree when every starting state gives the same final reading after every common continuation, including stopping immediately. Intermediate readings within an expression are private. Duration, energy and action history are invisible unless modeled in the world.
-4. **Invention.** Start with the empty effect. Append every button to each new effect. Keep a new ID only when the resulting map on groups is new. The first word reaching it becomes its shortest spelling. IDs are local to the checked table.
+4. **Enumeration.** Start with the empty effect. Append every button to each new effect. Keep a new ID only when the resulting map on groups is new. The first word reaching it becomes its shortest spelling. IDs are local to the checked table.
 5. **Calculation.** Start at ID 0. For each action a, replace ID i with `append[i][a]`. Equal IDs license substitution. A failed equality returns an experiment that distinguishes the two sides.
 
 This is deterministic automaton minimization followed by construction of a transformation monoid (a set of effects closed under composition, including doing nothing). These are established mathematics. The research bet is that discovering a useful vocabulary can be made into a measurable machine task. This version fixes the discovery algorithm. It has no general theorem prover or autonomous language designer.
