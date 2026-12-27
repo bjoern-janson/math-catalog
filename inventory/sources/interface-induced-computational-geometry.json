@@ -1,0 +1,5 @@
+{"repo":"interface-induced-computational-geometry","commit":"32f89d19ebd879a8318786117398812bf85e9e0e","files":[
+["2026-12-08-accumulated-computational-geometry.md",[[1,7,["conjecture","definition"]],[9,26,["definition"]],[28,41,["conjecture","definition","derivation"]],[43,75,["conjecture","definition","derivation","formula"]],[77,97,["formula"]]]],
+["README.md",[[11,22,["definition","notation"]],[50,56,["conjecture","definition"]]]],
+["formalism.md",[[1,1,["definition"]],[5,21,["definition","formula"]],[23,36,["formula"]],[38,48,["formula"]],[50,60,["formula"]],[62,75,["formula"]],[77,87,["formula"]],[89,91,["conjecture"]]]]
+]}

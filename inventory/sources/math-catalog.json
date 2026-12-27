@@ -1,0 +1,6 @@
+{"repo":"math-catalog","commit":"7f67bcdaf7a97729286301ae2afb78539e912df5","files":[
+["README.md",[[13,19,["definition","derivation"]]]],
+["battery/MATHEMATICS.md",[[5,44,["formula"]],[46,53,["definition","formula"]],[55,69,["definition","derivation","formula"]],[71,86,["definition","derivation","formula"]],[88,100,["formula"]],[102,115,["formula"]]]],
+["battery/README.md",[[46,56,["derivation"]]]],
+["battery/model.py",[[23,29,["implementation"]],[40,46,["implementation"]]]]
+]}

@@ -1,0 +1,9 @@
+{"repo":"controlled-adaptation-thesis","commit":"040113221b04ccc86e74e568b769b7927ff9a376","files":[
+["FREEZE.md",[[23,37,["conjecture"]],[51,53,["definition"]]]],
+["LINEAGE.md",[[5,13,["conjecture"]],[15,42,["conjecture"]],[99,110,["conjecture"]],[112,114,["conjecture"]]]],
+["STATUS.md",[[16,27,["conjecture"]],[42,54,["conjecture"]],[81,91,["counterexample"]],[93,95,["conjecture"]]]],
+["THESIS.md",[[11,26,["definition"]],[28,48,["formula"]],[115,146,["formula"]],[263,276,["conjecture"]]]],
+["docs/ARCHITECTURE.md",[[17,33,["formula"]]]],
+["docs/BENCHMARK.md",[[71,75,["formula"]],[112,122,["formula"]],[135,145,["counterexample"]]]],
+["docs/GOVERNANCE.md",[[3,11,["formula"]]]]
+]}

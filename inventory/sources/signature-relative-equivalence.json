@@ -1,0 +1,6 @@
+{"repo":"signature-relative-equivalence","commit":"13dc223834eb0d61ad0235de6e77e3db5826c596","files":[
+["EXAMPLES.md",[[1,3,["definition"]],[5,43,["definition","formula"]],[45,70,["formula"]],[72,110,["formula"]],[184,216,["definition","formula"]],[218,249,["formula"]]]],
+["LITERATURE.md",[[30,49,["definition"]],[130,150,["derivation"]],[152,186,["derivation","formula"]],[188,206,["derivation"]],[208,216,["counterexample","derivation"]],[218,224,["derivation"]]]],
+["README.md",[[1,11,["counterexample"]],[13,39,["counterexample","definition","formula"]],[69,105,["formula"]],[107,125,["definition","formula"]],[127,170,["counterexample","formula"]],[172,192,["definition","derivation"]],[194,200,["counterexample","derivation"]]]],
+["THEORY.md",[[5,21,["definition","formula"]],[23,36,["counterexample","definition","derivation"]],[38,46,["formula"]],[48,56,["counterexample","derivation","formula"]],[58,78,["definition"]],[80,92,["definition","derivation"]],[106,118,["definition"]],[120,136,["derivation","formula"]],[138,158,["definition","formula"]],[160,174,["definition","formula"]],[176,183,["definition","derivation"]],[185,198,["definition"]],[200,250,["counterexample","definition","formula"]],[252,254,["derivation"]],[256,264,["derivation","formula"]],[266,280,["derivation","formula"]],[282,290,["definition","derivation","formula"]]]]
+]}

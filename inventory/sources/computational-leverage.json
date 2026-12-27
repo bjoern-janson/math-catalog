@@ -1,0 +1,4 @@
+{"repo":"computational-leverage","commit":"ef5f604ffec0922420c41f9921dee235583f3339","files":[
+["BENCHMARKS.md",[[1,5,["notation"]],[7,8,["notation"]],[10,11,["notation"]],[13,20,["notation"]],[22,30,["empirical","notation"]],[32,48,["notation"]],[50,62,["notation"]],[64,80,["empirical","formula"]],[82,92,["notation"]],[94,97,["empirical","notation"]]]],
+["README.md",[[40,50,["definition","formula"]],[52,58,["formula"]],[60,66,["formula"]],[68,81,["definition","formula"]],[83,94,["formula"]],[96,100,["notation"]],[102,113,["definition"]],[135,145,["definition","notation"]],[147,149,["counterexample"]]]]
+]}

@@ -1,0 +1,8 @@
+{"repo":"resolution-horizon","commit":"3ea1c49c7afde90ff81003e4908f9705ba33fea3","files":[
+["README.md",[[1,3,["definition"]],[5,15,["conjecture","notation"]],[17,26,["conjecture","definition","formula"]],[28,41,["formula"]],[43,51,["definition","formula"]]]],
+["docs/experimental_protocols.md",[[11,13,["empirical","formula"]],[15,18,["formula"]],[20,24,["notation"]],[26,40,["formula"]],[42,51,["definition","formula"]]]],
+["docs/mathematical_specification.md",[[7,16,["definition","formula"]],[18,24,["definition","formula"]],[26,38,["definition","formula"]],[44,47,["definition","formula"]],[49,54,["formula"]],[56,60,["formula"]]]],
+["docs/notation.md",[[7,18,["definition","notation"]],[20,30,["definition","notation"]],[32,41,["definition","notation"]]]],
+["docs/theory.md",[[1,7,["notation"]],[9,21,["counterexample","definition","formula"]],[23,31,["notation"]]]],
+["instrument.py",[[16,23,["implementation"]],[42,60,["implementation"]]]]
+]}

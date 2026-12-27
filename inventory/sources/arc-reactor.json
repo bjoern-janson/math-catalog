@@ -1,0 +1,13 @@
+{"repo":"arc-reactor","commit":"16e6972de4f9c5dfb2039baa88d520a41ea7e613","files":[
+["README.md",[[13,45,["conjecture","notation"]],[47,67,["notation"]],[71,75,["notation"]],[77,89,["notation"]],[91,97,["notation"]],[99,117,["formula"]],[119,127,["notation"]],[129,133,["notation"]],[135,145,["definition","formula"]],[185,199,["conjecture","notation"]],[201,221,["derivation","notation"]],[223,236,["conjecture","notation"]]]],
+["docs/RND_CHARTER.md",[[4,12,["conjecture","definition"]],[30,30,["conjecture"]],[32,64,["conjecture","formula"]],[66,86,["notation"]],[88,102,["notation"]],[104,124,["notation"]],[126,145,["formula"]],[147,171,["formula"]],[173,191,["formula"]],[193,205,["definition","formula"]],[211,211,["conjecture"]],[226,238,["formula"]],[246,262,["notation"]],[264,274,["notation"]],[286,294,["formula"]],[296,302,["notation"]],[304,320,["notation"]],[324,341,["notation"]],[343,375,["definition","notation"]],[381,389,["notation"]],[393,399,["notation"]],[401,409,["notation"]],[417,421,["definition"]],[453,483,["conjecture"]],[485,495,["notation"]]]],
+["src/arc/evaluation/future_capacity.py",[[125,131,["implementation"]]]],
+["src/arc/evaluation/recovery.py",[[82,88,["implementation"]]]],
+["src/arc/evaluation/retention.py",[[54,60,["implementation"]],[82,88,["implementation"]]]],
+["src/arc/governor/permission.py",[[37,43,["implementation"]]]],
+["src/rahu/envs/attribution_ambiguity.py",[[96,102,["implementation"]]]],
+["src/rahu/envs/representation_shift.py",[[59,64,["implementation"]]]],
+["src/rahu/envs/rule_inversion.py",[[116,122,["implementation"]]]],
+["src/rahu/telemetry/logger.py",[[47,53,["implementation"]],[76,81,["implementation"]]]],
+["src/utils/math.py",[[33,46,["implementation"]],[69,74,["implementation"]],[214,228,["implementation"]],[237,243,["implementation"]]]]
+]}

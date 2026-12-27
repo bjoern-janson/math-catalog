@@ -1,0 +1,5 @@
+{"repo":"aaa","commit":"45061c6ea30edf4c16833c3deca0b13c2d98bb8f","files":[
+["README.md",[[15,34,["definition","formula"]],[56,68,["definition","formula"]],[70,95,["definition","formula"]]]],
+["formalization/AAA_CONCEPT_V0.md",[[3,13,["formula"]],[15,34,["formula"]],[36,53,["formula"]],[55,81,["formula"]],[83,120,["notation"]],[122,148,["derivation","formula"]],[150,190,["definition","formula"]],[208,227,["definition"]],[229,251,["notation"]],[253,276,["definition","formula"]],[278,305,["definition"]]]],
+["formalization/CLAIM_HIERARCHY_V0.md",[[7,19,["notation"]],[21,46,["formula"]],[48,60,["notation"]],[70,89,["formula"]],[104,121,["formula"]]]]
+]}

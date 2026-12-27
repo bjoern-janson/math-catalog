@@ -1,0 +1,8 @@
+{"repo":"voyager2","commit":"b3b0999b20da3a4d6a182af1296a8baf1fe820c6","files":[
+["AGENTS.md",[[7,21,["formula"]]]],
+["BRIEF.md",[[9,22,["counterexample","formula"]],[24,28,["derivation","formula"]],[30,34,["counterexample"]],[56,66,["derivation","formula"]],[68,72,["formula"]]]],
+["README.md",[[73,84,["formula"]],[86,101,["empirical"]],[103,107,["derivation"]]]],
+["study01.mjs",[[18,27,["implementation"]],[30,36,["implementation"]],[37,43,["implementation"]],[84,94,["implementation"]],[117,123,["implementation"]],[134,137,["implementation"]]]],
+["study02.mjs",[[10,29,["implementation"]],[38,44,["implementation"]],[55,58,["implementation"]]]],
+["which-bit.md",[[1,5,["counterexample"]],[13,27,["formula"]],[29,47,["derivation","formula"]],[49,58,["empirical"]],[66,70,["derivation"]]]]
+]}

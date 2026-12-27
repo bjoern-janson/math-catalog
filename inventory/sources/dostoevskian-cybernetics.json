@@ -1,0 +1,7 @@
+{"repo":"dostoevskian-cybernetics","commit":"f4159b63d0dcdb748f4b9ce6009439103e9a2690","files":[
+["CFAE.md",[[1,9,["derivation"]],[11,28,["conjecture","derivation"]],[30,76,["derivation","formula"]],[78,108,["derivation","formula"]],[110,127,["conjecture","notation"]],[129,147,["conjecture","formula"]],[149,196,["notation"]],[198,202,["conjecture"]]]],
+["METRICS.md",[[3,20,["derivation"]],[22,47,["definition","derivation","formula"]],[49,57,["notation"]],[59,65,["conjecture"]],[75,94,["formula"]],[96,119,["formula"]],[121,145,["formula"]],[147,158,["notation"]],[160,170,["notation"]],[172,206,["formula"]],[208,225,["formula"]],[245,250,["conjecture"]],[267,298,["formula"]]]],
+["OPEN_QUESTIONS.md",[[1,9,["conjecture"]],[11,11,["conjecture","notation"]],[13,21,["conjecture","formula"]],[23,33,["conjecture"]],[60,68,["notation"]],[78,78,["notation"]],[80,90,["notation"]],[92,103,["notation"]],[107,115,["counterexample"]],[117,131,["conjecture"]],[133,133,["derivation"]],[141,153,["conjecture"]]]],
+["README.md",[[3,15,["conjecture"]],[21,32,["derivation"]],[47,53,["conjecture","derivation"]],[68,72,["notation"]],[74,76,["derivation"]],[108,123,["notation"]],[140,159,["conjecture","counterexample","formula"]],[163,177,["formula"]],[179,201,["formula"]],[203,215,["derivation"]],[275,283,["conjecture"]]]],
+["THEORY.md",[[1,16,["conjecture","derivation"]],[18,62,["conjecture","counterexample","formula"]],[95,110,["derivation"]],[154,172,["conjecture","formula"]],[174,191,["conjecture"]]]]
+]}

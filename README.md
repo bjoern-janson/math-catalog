@@ -10,6 +10,14 @@ This catalog collects mathematical statements from seven research repositories. 
 |---:|---:|---:|---:|
 | 35 | 22 | 9 | 6 |
 
+## Explore beyond the catalog
+
+[Public source inventory](inventory/README.md) · [Machine index](inventory/index.json)
+
+Search 15,463 candidate passages by repository, tag or file path. They include definitions, formulas, possible counterexamples, conjectures, derivations, implementations and measurements. The original 72 entries are unchanged. The wider search includes unreviewed and repeated passages.
+
+Run `python3 inventory/find.py --tag definition --repo opencore` to print the matching source links.
+
 ## Find a statement
 
 Open the [index](catalog/README.md) and search for an ID, title or repository. For example, [R005](catalog/README.md#opencore) asks when two states have the same consequences. Its source link gives the definition and assumptions.

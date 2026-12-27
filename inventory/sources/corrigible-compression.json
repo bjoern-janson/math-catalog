@@ -1,0 +1,7 @@
+{"repo":"corrigible-compression","commit":"1f9f057ef833f66ead1ebbb5df6de12b6ee3fd3f","files":[
+["README.md",[[5,29,["conjecture","derivation"]],[62,90,["definition"]],[92,112,["formula"]],[114,134,["conjecture"]],[150,155,["conjecture"]],[157,183,["conjecture"]]]],
+["docs/CONSTITUTION.md",[[1,5,["conjecture","derivation"]],[21,42,["conjecture","derivation"]],[44,76,["formula"]],[114,146,["definition"]],[174,202,["conjecture"]]]],
+["docs/CORRIGIBLE_MEMORY.md",[[19,39,["derivation"]],[88,110,["derivation"]],[112,136,["conjecture","derivation"]],[138,150,["conjecture"]],[152,167,["derivation"]]]],
+["docs/EVIDENCE.md",[[1,11,["conjecture"]],[13,37,["conjecture"]],[89,99,["definition"]],[139,160,["formula"]],[248,271,["derivation"]]]],
+["docs/FRONTIER.md",[[5,33,["formula"]],[74,104,["definition"]],[165,193,["formula"]],[195,211,["conjecture"]]]]
+]}

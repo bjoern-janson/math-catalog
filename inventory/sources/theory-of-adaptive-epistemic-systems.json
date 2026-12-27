@@ -1,0 +1,14 @@
+{"repo":"theory-of-adaptive-epistemic-systems","commit":"f8491b695440066c0bdb8b7f47eefa008cd73a0b","files":[
+["CONTRIBUTING.md",[[17,30,["definition"]]]],
+["README.md",[[5,17,["conjecture"]],[19,48,["derivation"]],[101,121,["formula"]],[123,141,["formula"]],[159,173,["conjecture","definition"]],[175,185,["definition"]],[187,200,["conjecture"]],[204,207,["definition"]],[209,212,["definition"]]]],
+["docs/axioms.md",[[1,1,["definition"]],[3,29,["definition","formula"]],[31,39,["definition"]],[41,47,["definition","derivation"]],[49,59,["definition"]],[61,79,["definition","derivation","notation"]],[81,87,["definition"]],[89,105,["definition","formula"]],[107,125,["definition","notation"]],[127,133,["definition"]],[135,143,["definition"]],[145,153,["definition"]],[155,161,["definition"]]]],
+["docs/definitions.md",[[67,79,["notation"]],[91,101,["notation"]],[121,133,["notation"]],[153,169,["derivation","formula"]],[171,182,["notation"]]]],
+["docs/formalism.md",[[1,1,["definition"]],[3,26,["formula"]],[28,54,["formula"]],[56,74,["formula"]],[76,112,["formula"]],[114,137,["derivation","formula"]],[139,157,["definition","formula"]],[159,196,["formula"]],[198,214,["formula"]],[216,240,["notation"]],[242,262,["notation"]],[264,276,["notation"]],[278,291,["definition","derivation"]]]],
+["docs/open_questions.md",[[3,19,["definition"]],[21,44,["formula"]],[46,60,["derivation"]],[104,126,["notation"]],[128,146,["conjecture"]],[181,203,["notation"]],[260,277,["definition"]],[279,287,["conjecture"]]]],
+["docs/related_work.md",[[24,55,["formula"]],[57,89,["conjecture","notation"]],[250,270,["conjecture"]]]],
+["docs/theory.md",[[44,71,["notation"]],[117,141,["derivation","notation"]],[163,185,["notation"]],[187,207,["formula"]],[252,265,["definition"]]]],
+["figures/README.md",[[20,34,["notation"]],[36,51,["derivation"]]]],
+["figures/adaptive_epistemic_loop.md",[[37,47,["derivation","notation"]]]],
+["figures/research_stack.md",[[1,27,["derivation"]]]],
+["paper.md",[[4,16,["conjecture"]],[41,70,["notation"]],[72,106,["notation"]],[108,144,["formula"]],[150,171,["formula"]],[173,195,["notation"]],[197,217,["notation"]],[219,239,["formula"]],[275,288,["definition","derivation"]],[290,306,["conjecture","definition","derivation"]],[308,327,["notation"]]]]
+]}

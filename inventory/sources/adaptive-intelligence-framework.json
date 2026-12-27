@@ -1,0 +1,7 @@
+{"repo":"adaptive-intelligence-framework","commit":"f3de2ce4305930abefb4bf095cb2ca00393fa6ab","files":[
+["ARCHITECTURE.md",[[7,26,["conjecture","formula"]]]],
+["README.md",[[5,19,["conjecture","formula"]],[21,62,["notation"]],[64,89,["formula"]],[91,111,["notation"]]]],
+["docs/causal-stack.md",[[44,62,["notation"]],[64,84,["notation"]],[86,98,["formula"]],[100,126,["conjecture","notation"]]]],
+["docs/implementation-map.md",[[29,49,["notation"]],[53,80,["formula"]],[84,107,["conjecture","definition","notation"]],[129,147,["notation"]]]],
+["docs/validation.md",[[1,9,["definition"]],[77,95,["conjecture","formula"]]]]
+]}

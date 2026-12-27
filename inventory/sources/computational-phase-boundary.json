@@ -1,0 +1,18 @@
+{"repo":"computational-phase-boundary","commit":"f1318f7503a98fe164327a971f9627c8d877db40","files":[
+["README.md",[[7,35,["conjecture","notation"]],[37,52,["notation"]]]],
+["case_studies  /autodiff_transition.md",[[3,32,["conjecture","notation"]],[56,79,["conjecture","derivation"]],[81,103,["notation"]],[105,136,["conjecture","formula"]],[138,177,["conjecture","derivation","formula"]],[179,210,["formula"]],[212,240,["definition","notation"]],[312,321,["definition"]],[402,423,["notation"]],[425,450,["notation"]]]],
+["case_studies  /case_001_manual_derivatives_to_automatic_differentiation.md",[[9,25,["conjecture","formula"]],[29,56,["derivation"]],[60,95,["derivation"]],[187,212,["formula"]]]],
+["case_studies  /case_002_assembly_to_compilers.md",[[9,25,["conjecture","formula"]],[123,157,["conjecture"]]]],
+["case_studies  /case_003_deep_learning_scaling.md",[[9,34,["conjecture"]],[300,330,["formula"]]]],
+["case_studies  /case_005_adversarial_resource_scaling_stress_test.md",[[9,39,["conjecture"]],[70,106,["formula"]]]],
+["case_studies  /case_006_convergent_validity_test.md",[[9,21,["conjecture"]],[325,337,["derivation"]]]],
+["case_studies  /case_007_minimax_to_alpha_beta_pruning.md",[[9,29,["conjecture","formula"]],[211,236,["formula"]]]],
+["data/README.md",[[3,31,["notation"]],[33,54,["conjecture"]],[56,72,["notation"]]]],
+["docs/consciousness-speculation.md",[[3,21,["conjecture"]],[23,52,["formula"]],[54,107,["notation"]],[109,148,["conjecture","formula"]],[150,182,["conjecture"]],[260,283,["conjecture","notation"]],[345,347,["conjecture"]],[427,447,["conjecture","definition","notation"]]]],
+["docs/emerging-insights.md",[[3,19,["formula"]],[21,49,["conjecture","derivation","formula"]],[63,69,["notation"]],[71,83,["notation"]],[85,114,["notation"]],[122,130,["notation"]],[132,166,["formula"]],[168,214,["formula"]],[246,261,["formula"]],[277,299,["formula"]],[301,324,["formula"]],[326,344,["conjecture","formula"]],[346,366,["notation"]]]],
+["docs/emerging-insights2.md",[[19,48,["notation"]],[50,89,["notation"]],[91,123,["notation"]],[125,131,["definition"]],[165,189,["definition","formula"]],[223,245,["conjecture"]],[247,280,["formula"]],[282,318,["notation"]],[320,341,["formula"]]]],
+["docs/trajectory-coherence-a.md",[[3,31,["formula"]],[43,77,["notation"]],[79,102,["notation"]],[163,187,["formula"]],[189,212,["conjecture","notation"]]]],
+["falsification.md",[[17,41,["formula"]],[56,75,["formula"]],[81,85,["conjecture"]],[87,105,["notation"]],[122,140,["notation"]],[142,175,["formula"]],[177,203,["formula"]],[205,223,["counterexample","notation"]],[225,245,["notation"]],[263,275,["notation"]],[277,295,["notation"]],[297,327,["formula"]]]],
+["methodology.md",[[3,16,["conjecture","notation"]],[18,46,["conjecture","notation"]],[48,66,["formula"]],[68,78,["formula"]],[80,95,["conjecture","notation"]],[97,112,["notation"]],[114,130,["notation"]],[132,167,["formula"]],[169,202,["derivation","formula"]],[266,294,["formula"]],[296,310,["notation"]],[312,328,["notation"]]]],
+["theory.md",[[24,33,["definition","formula"]],[35,49,["notation"]],[51,66,["notation"]],[68,80,["notation"]],[82,92,["notation"]],[94,104,["notation"]],[106,132,["formula"]],[134,156,["formula"]],[158,172,["notation"]],[174,188,["notation"]],[190,204,["notation"]],[206,223,["conjecture","formula"]],[225,237,["notation"]],[239,253,["notation"]],[255,268,["notation"]],[272,289,["notation"]],[291,308,["notation"]],[310,338,["derivation","formula"]],[340,364,["notation"]],[366,392,["formula"]],[394,419,["formula"]],[421,445,["formula"]],[459,463,["conjecture"]]]]
+]}

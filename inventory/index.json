@@ -1,0 +1,619 @@
+{
+  "format": "math-catalog.inventory/1",
+  "date": "2026-12-27",
+  "owner": "bjoern-janson",
+  "layout": [
+    "relative path",
+    "list of [first line, last line, tags]"
+  ],
+  "sources": [
+    {
+      "repo": "interface-induced-computational-geometry",
+      "commit": "32f89d19ebd879a8318786117398812bf85e9e0e",
+      "files_read": 3,
+      "files_matched": 3,
+      "passages": 15,
+      "index": "sources/interface-induced-computational-geometry.json"
+    },
+    {
+      "repo": "computational-leverage",
+      "commit": "ef5f604ffec0922420c41f9921dee235583f3339",
+      "files_read": 2,
+      "files_matched": 2,
+      "passages": 19,
+      "index": "sources/computational-leverage.json"
+    },
+    {
+      "repo": "computational-phase-boundary",
+      "commit": "f1318f7503a98fe164327a971f9627c8d877db40",
+      "files_read": 17,
+      "files_matched": 16,
+      "passages": 111,
+      "index": "sources/computational-phase-boundary.json"
+    },
+    {
+      "repo": "computational-resolution-horizon",
+      "commit": "30f661149443d12eebdcdd8e7f017667b61bfea2",
+      "files_read": 11,
+      "files_matched": 10,
+      "passages": 161,
+      "index": "sources/computational-resolution-horizon.json"
+    },
+    {
+      "repo": "resolution-horizon",
+      "commit": "3ea1c49c7afde90ff81003e4908f9705ba33fea3",
+      "files_read": 9,
+      "files_matched": 6,
+      "passages": 24,
+      "index": "sources/resolution-horizon.json"
+    },
+    {
+      "repo": "representation-elasticity",
+      "commit": "06ac3e74e5c3cff3221a597f4caf82478598b884",
+      "files_read": 6,
+      "files_matched": 6,
+      "passages": 37,
+      "index": "sources/representation-elasticity.json"
+    },
+    {
+      "repo": "adaptive-metric-compiler",
+      "commit": "47e6423d0da177730d1553d48df74510501778ab",
+      "files_read": 10,
+      "files_matched": 10,
+      "passages": 101,
+      "index": "sources/adaptive-metric-compiler.json"
+    },
+    {
+      "repo": "adaptive-evolutionary-dynamics",
+      "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+      "files_read": 47,
+      "files_matched": 35,
+      "passages": 661,
+      "index": "sources/adaptive-evolutionary-dynamics.json"
+    },
+    {
+      "repo": "cget",
+      "commit": "942de6bda50fb61d6a66b82811ceff6ab3ad1784",
+      "files_read": 41,
+      "files_matched": 33,
+      "passages": 320,
+      "index": "sources/cget.json"
+    },
+    {
+      "repo": "alignment-spine",
+      "commit": "7b7c484e9b81db394e2f759b849d9a17548ce80d",
+      "files_read": 2,
+      "files_matched": 2,
+      "passages": 17,
+      "index": "sources/alignment-spine.json"
+    },
+    {
+      "repo": "causal-permeability-principle",
+      "commit": "c9b9b5581cdeb7dae49afd4b8e510ba838ec250a",
+      "files_read": 1,
+      "files_matched": 1,
+      "passages": 5,
+      "index": "sources/causal-permeability-principle.json"
+    },
+    {
+      "repo": "rpb_v0_1",
+      "commit": "88e5f045bcd50da608867623bc9be1adf284c997",
+      "files_read": 3,
+      "files_matched": 3,
+      "passages": 8,
+      "index": "sources/rpb_v0_1.json"
+    },
+    {
+      "repo": "recursive-adaptive-dynamics",
+      "commit": "5b305d2c7d7c4e342a484e59b0bb437727da2abf",
+      "files_read": 10,
+      "files_matched": 10,
+      "passages": 219,
+      "index": "sources/recursive-adaptive-dynamics.json"
+    },
+    {
+      "repo": "adaptive-intelligence-theory",
+      "commit": "20ac0fe1f085a35ce44effd92056df848919f16c",
+      "files_read": 6,
+      "files_matched": 6,
+      "passages": 35,
+      "index": "sources/adaptive-intelligence-theory.json"
+    },
+    {
+      "repo": "constitutional-correction-capacity",
+      "commit": "29914ee25f7ab64820508ac6f59098f9a146fb88",
+      "files_read": 38,
+      "files_matched": 34,
+      "passages": 282,
+      "index": "sources/constitutional-correction-capacity.json"
+    },
+    {
+      "repo": "meta-process-framework",
+      "commit": "642cb6bcd131309b9e9628fc39f228b92e4ed966",
+      "files_read": 2,
+      "files_matched": 2,
+      "passages": 17,
+      "index": "sources/meta-process-framework.json"
+    },
+    {
+      "repo": "adaptive-permeability",
+      "commit": "c00e1f19926bec838f983cc6e57ff7869f488c9d",
+      "files_read": 1,
+      "files_matched": 1,
+      "passages": 13,
+      "index": "sources/adaptive-permeability.json"
+    },
+    {
+      "repo": "adaptive-stability-framework",
+      "commit": "c723bf51f8ef83f415c1e1808a533a9f7afa771d",
+      "files_read": 13,
+      "files_matched": 13,
+      "passages": 228,
+      "index": "sources/adaptive-stability-framework.json"
+    },
+    {
+      "repo": "ancestor-architecture",
+      "commit": "b033c214144c43f498a7bcf56b8d3bd57b5d6f2c",
+      "files_read": 82,
+      "files_matched": 29,
+      "passages": 441,
+      "index": "sources/ancestor-architecture.json"
+    },
+    {
+      "repo": "grounded-recursive-adaptation",
+      "commit": "4d7365abe174c595473c02497394a2d8b47ab99c",
+      "files_read": 25,
+      "files_matched": 25,
+      "passages": 374,
+      "index": "sources/grounded-recursive-adaptation.json"
+    },
+    {
+      "repo": "causal-transition-condition",
+      "commit": "fe899838979fcf0e6ee2f43011420a79b58daff8",
+      "files_read": 22,
+      "files_matched": 10,
+      "passages": 133,
+      "index": "sources/causal-transition-condition.json"
+    },
+    {
+      "repo": "ctre_simulator",
+      "commit": "a3ef7b068a8b93c1892d082d63f35eaf0eae31b6",
+      "files_read": 7,
+      "files_matched": 6,
+      "passages": 18,
+      "index": "sources/ctre_simulator.json"
+    },
+    {
+      "repo": "ree",
+      "commit": "855432a9f55be699e2747e7aaea38a34285cf5a8",
+      "files_read": 3,
+      "files_matched": 3,
+      "passages": 17,
+      "index": "sources/ree.json"
+    },
+    {
+      "repo": "adaptive-intelligence-framework",
+      "commit": "f3de2ce4305930abefb4bf095cb2ca00393fa6ab",
+      "files_read": 5,
+      "files_matched": 5,
+      "passages": 15,
+      "index": "sources/adaptive-intelligence-framework.json"
+    },
+    {
+      "repo": "aseb-framework",
+      "commit": "09abf2ee64bcf4488ba4e093162405c516422d37",
+      "files_read": 11,
+      "files_matched": 10,
+      "passages": 180,
+      "index": "sources/aseb-framework.json"
+    },
+    {
+      "repo": "axiom-forge-mk1",
+      "commit": "5a488d137c947df8eb8f88fba6dd74fc1b25985c",
+      "files_read": 32,
+      "files_matched": 13,
+      "passages": 205,
+      "index": "sources/axiom-forge-mk1.json"
+    },
+    {
+      "repo": "adaptive-inheritance",
+      "commit": "5fce9982cd74ef735ac4b6ffae8e1bdf494b35fa",
+      "files_read": 23,
+      "files_matched": 8,
+      "passages": 134,
+      "index": "sources/adaptive-inheritance.json"
+    },
+    {
+      "repo": "rahu-benchmark",
+      "commit": "63368297857a1f5d67c7e522f812255c8c84041f",
+      "files_read": 32,
+      "files_matched": 7,
+      "passages": 107,
+      "index": "sources/rahu-benchmark.json"
+    },
+    {
+      "repo": "theory-of-adaptive-epistemic-systems",
+      "commit": "f8491b695440066c0bdb8b7f47eefa008cd73a0b",
+      "files_read": 13,
+      "files_matched": 12,
+      "passages": 72,
+      "index": "sources/theory-of-adaptive-epistemic-systems.json"
+    },
+    {
+      "repo": "law-of-adaptive-authority-dynamics",
+      "commit": "846addefe5cae75492ccbef71b33f116f722a044",
+      "files_read": 14,
+      "files_matched": 14,
+      "passages": 154,
+      "index": "sources/law-of-adaptive-authority-dynamics.json"
+    },
+    {
+      "repo": "arc-reactor",
+      "commit": "16e6972de4f9c5dfb2039baa88d520a41ea7e613",
+      "files_read": 59,
+      "files_matched": 11,
+      "passages": 51,
+      "index": "sources/arc-reactor.json"
+    },
+    {
+      "repo": "interface-theory",
+      "commit": "61bef6c4eb9ee46cc38ac85a2f91874f9f8642a5",
+      "files_read": 149,
+      "files_matched": 66,
+      "passages": 494,
+      "index": "sources/interface-theory.json"
+    },
+    {
+      "repo": "the-correctable-lineage",
+      "commit": "422411ea22fb3154a5bed2b0c950ab1b3f2bba5b",
+      "files_read": 83,
+      "files_matched": 64,
+      "passages": 812,
+      "index": "sources/the-correctable-lineage.json"
+    },
+    {
+      "repo": "dostoevskian-cybernetics",
+      "commit": "f4159b63d0dcdb748f4b9ce6009439103e9a2690",
+      "files_read": 5,
+      "files_matched": 5,
+      "passages": 49,
+      "index": "sources/dostoevskian-cybernetics.json"
+    },
+    {
+      "repo": "controlled-adaptation-thesis",
+      "commit": "040113221b04ccc86e74e568b769b7927ff9a376",
+      "files_read": 10,
+      "files_matched": 7,
+      "passages": 19,
+      "index": "sources/controlled-adaptation-thesis.json"
+    },
+    {
+      "repo": "negative-space-search",
+      "commit": "307c24576ebea951be04d187c61e7428f4f0e184",
+      "files_read": 81,
+      "files_matched": 46,
+      "passages": 102,
+      "index": "sources/negative-space-search.json"
+    },
+    {
+      "repo": "magikarp",
+      "commit": "876dbe9fae2d2ddb93419b1072162dc1491d3d7f",
+      "files_read": 44,
+      "files_matched": 25,
+      "passages": 111,
+      "index": "sources/magikarp.json"
+    },
+    {
+      "repo": "cars",
+      "commit": "190fa39ae5a011377f8fd6eeddb975158a483b05",
+      "files_read": 160,
+      "files_matched": 112,
+      "passages": 464,
+      "index": "sources/cars.json"
+    },
+    {
+      "repo": "correction-capable-adaptation",
+      "commit": "b0aa3a2a65d08b7349f9c45228a861b36cc654c8",
+      "files_read": 41,
+      "files_matched": 35,
+      "passages": 170,
+      "index": "sources/correction-capable-adaptation.json"
+    },
+    {
+      "repo": "future-sufficiency",
+      "commit": "2f4ca824e02b89df0c23d64de312c4f93a4c8a41",
+      "files_read": 161,
+      "files_matched": 134,
+      "passages": 1159,
+      "index": "sources/future-sufficiency.json"
+    },
+    {
+      "repo": "ssi",
+      "commit": "362594d4337a1c72556b501b6477ff624db919e1",
+      "files_read": 506,
+      "files_matched": 191,
+      "passages": 930,
+      "index": "sources/ssi.json"
+    },
+    {
+      "repo": "cerebro",
+      "commit": "7c63d0f9024ee04d2ae84d979cc323b0ba37b613",
+      "files_read": 615,
+      "files_matched": 290,
+      "passages": 827,
+      "index": "sources/cerebro.json"
+    },
+    {
+      "repo": "correction-localized-predictive-representation",
+      "commit": "9c0abbc87720c927cca35a8b465d093130f3b6ba",
+      "files_read": 1,
+      "files_matched": 1,
+      "passages": 7,
+      "index": "sources/correction-localized-predictive-representation.json"
+    },
+    {
+      "repo": "cognitive-core",
+      "commit": "4c886de508515c0c934b5c510f3ab4abca598f04",
+      "files_read": 1,
+      "files_matched": 1,
+      "passages": 11,
+      "index": "sources/cognitive-core.json"
+    },
+    {
+      "repo": "cognitive-evolution-architecture",
+      "commit": "ef3f60f8a7e00a2ab4cb003cbf00e05fae7e238a",
+      "files_read": 26,
+      "files_matched": 26,
+      "passages": 93,
+      "index": "sources/cognitive-evolution-architecture.json"
+    },
+    {
+      "repo": "opencore",
+      "commit": "d85aac9fa35ea4ba21afebc73b9cb8970c2a1dbf",
+      "files_read": 158,
+      "files_matched": 104,
+      "passages": 764,
+      "index": "sources/opencore.json"
+    },
+    {
+      "repo": "alphafold3-oc",
+      "commit": "3f77b4b393ca81ed3b238a28e20cf9292dade2a6",
+      "files_read": 142,
+      "files_matched": 47,
+      "passages": 119,
+      "index": "sources/alphafold3-oc.json"
+    },
+    {
+      "repo": "xm-oc",
+      "commit": "9d06ced61e2d2775a34782eb5830584ae4ef6094",
+      "files_read": 88,
+      "files_matched": 42,
+      "passages": 156,
+      "index": "sources/xm-oc.json"
+    },
+    {
+      "repo": "corrigible-compression",
+      "commit": "1f9f057ef833f66ead1ebbb5df6de12b6ee3fd3f",
+      "files_read": 5,
+      "files_matched": 5,
+      "passages": 25,
+      "index": "sources/corrigible-compression.json"
+    },
+    {
+      "repo": "signature-relative-equivalence",
+      "commit": "13dc223834eb0d61ad0235de6e77e3db5826c596",
+      "files_read": 8,
+      "files_matched": 4,
+      "passages": 36,
+      "index": "sources/signature-relative-equivalence.json"
+    },
+    {
+      "repo": "corrigibility-distillation",
+      "commit": "9e264a91a0ed15d60cb498a8d29e1e0abea09be9",
+      "files_read": 112,
+      "files_matched": 52,
+      "passages": 261,
+      "index": "sources/corrigibility-distillation.json"
+    },
+    {
+      "repo": "white-rabbit",
+      "commit": "367a26d2d8289e9b178076891d3046111f9326a2",
+      "files_read": 45,
+      "files_matched": 22,
+      "passages": 77,
+      "index": "sources/white-rabbit.json"
+    },
+    {
+      "repo": "PHASEONEbig",
+      "commit": "0e0aeeaea2ac3fc7f75e03fe01d05f0bc5a75e1b",
+      "files_read": 34,
+      "files_matched": 21,
+      "passages": 195,
+      "index": "sources/PHASEONEbig.json"
+    },
+    {
+      "repo": "ml-didacticism",
+      "commit": "68c6bbfcfac4b3ba774030fbb060605c5dc87055",
+      "files_read": 174,
+      "files_matched": 127,
+      "passages": 2605,
+      "index": "sources/ml-didacticism.json"
+    },
+    {
+      "repo": "reach",
+      "commit": "92b42dec33e3fd62214ffd5551130a670eb4b923",
+      "files_read": 448,
+      "files_matched": 49,
+      "passages": 260,
+      "index": "sources/reach.json"
+    },
+    {
+      "repo": "crank",
+      "commit": "5d87074b62355b64483f77e02464362940c9084f",
+      "files_read": 27,
+      "files_matched": 3,
+      "passages": 21,
+      "index": "sources/crank.json"
+    },
+    {
+      "repo": "representation-revision",
+      "commit": "b556519616c4e94d78efea115ac038cfc8783834",
+      "files_read": 87,
+      "files_matched": 31,
+      "passages": 85,
+      "index": "sources/representation-revision.json"
+    },
+    {
+      "repo": "matrix",
+      "commit": "5bca7ec6508e9d7ca1008ba745748281139fcfac",
+      "files_read": 86,
+      "files_matched": 39,
+      "passages": 307,
+      "index": "sources/matrix.json"
+    },
+    {
+      "repo": "revisable-computational-topology",
+      "commit": "7996daff3269da8e6e383cccd305eee990fead1a",
+      "files_read": 2,
+      "files_matched": 2,
+      "passages": 59,
+      "index": "sources/revisable-computational-topology.json"
+    },
+    {
+      "repo": "revisics",
+      "commit": "f5874063b06997f49f3ee80d291de879c8d27a7f",
+      "files_read": 10,
+      "files_matched": 10,
+      "passages": 151,
+      "index": "sources/revisics.json"
+    },
+    {
+      "repo": "arc-reactor-mk-ii",
+      "commit": "8510396de033913c1fdc45432bd361ebb0f93eed",
+      "files_read": 3,
+      "files_matched": 1,
+      "passages": 19,
+      "index": "sources/arc-reactor-mk-ii.json"
+    },
+    {
+      "repo": "intervention-response",
+      "commit": "158135c60b0b2d10b4bea6d0f3b49de0689504ff",
+      "files_read": 5,
+      "files_matched": 4,
+      "passages": 6,
+      "index": "sources/intervention-response.json"
+    },
+    {
+      "repo": "aaa",
+      "commit": "45061c6ea30edf4c16833c3deca0b13c2d98bb8f",
+      "files_read": 3,
+      "files_matched": 3,
+      "passages": 19,
+      "index": "sources/aaa.json"
+    },
+    {
+      "repo": "standing",
+      "commit": "f4c98aecbcf7367e12ff4e011b66b068d952bffb",
+      "files_read": 3,
+      "files_matched": 2,
+      "passages": 19,
+      "index": "sources/standing.json"
+    },
+    {
+      "repo": "adaptive-leverage",
+      "commit": "2d68c20301a7765a8a6e17b37f9c40bb878db29b",
+      "files_read": 133,
+      "files_matched": 13,
+      "passages": 131,
+      "index": "sources/adaptive-leverage.json"
+    },
+    {
+      "repo": "creative-corrigibility",
+      "commit": "0bd571986ed2e83d514673f843656c2d261cb5cf",
+      "files_read": 0,
+      "files_matched": 0,
+      "passages": 0,
+      "index": "sources/creative-corrigibility.json"
+    },
+    {
+      "repo": "loss-response",
+      "commit": "e83f73c6586bb9c2a9b996cfcc075102c856f5f7",
+      "files_read": 6,
+      "files_matched": 6,
+      "passages": 37,
+      "index": "sources/loss-response.json"
+    },
+    {
+      "repo": "hexcore",
+      "commit": "93342f347ae27c3b2cb8db4c9a998a825f611ddd",
+      "files_read": 167,
+      "files_matched": 96,
+      "passages": 189,
+      "index": "sources/hexcore.json"
+    },
+    {
+      "repo": "flipbook",
+      "commit": "b1d78c850ac3e59b3e11e03359a7885b6f6bbc58",
+      "files_read": 111,
+      "files_matched": 69,
+      "passages": 125,
+      "index": "sources/flipbook.json"
+    },
+    {
+      "repo": "voyager2",
+      "commit": "b3b0999b20da3a4d6a182af1296a8baf1fe820c6",
+      "files_read": 11,
+      "files_matched": 6,
+      "passages": 23,
+      "index": "sources/voyager2.json"
+    },
+    {
+      "repo": "gordo",
+      "commit": "875f22d29d3f898fbd41efcffb9b5fb2c3de3de2",
+      "files_read": 1,
+      "files_matched": 1,
+      "passages": 1,
+      "index": "sources/gordo.json"
+    },
+    {
+      "repo": "fine-day",
+      "commit": "71d3da794e5cf9506f7f852b4718e971556dcced",
+      "files_read": 3,
+      "files_matched": 3,
+      "passages": 12,
+      "index": "sources/fine-day.json"
+    },
+    {
+      "repo": "elsa",
+      "commit": "1b1b2db6174bc015fc12d71ec0fa2692f8236fcd",
+      "files_read": 1,
+      "files_matched": 1,
+      "passages": 2,
+      "index": "sources/elsa.json"
+    },
+    {
+      "repo": "universe-generator",
+      "commit": "a9851791fe848fc51f827a0fc1056722cb0cc563",
+      "files_read": 37,
+      "files_matched": 21,
+      "passages": 32,
+      "index": "sources/universe-generator.json"
+    },
+    {
+      "repo": "math-catalog",
+      "commit": "7f67bcdaf7a97729286301ae2afb78539e912df5",
+      "files_read": 19,
+      "files_matched": 4,
+      "passages": 10,
+      "index": "sources/math-catalog.json"
+    },
+    {
+      "repo": "hexcore",
+      "commit": "d41c487a34292313ca15a71100c0d4a99352a137",
+      "files_read": 559,
+      "files_matched": 287,
+      "passages": 295,
+      "index": "sources/hexcore-archive.json"
+    }
+  ]
+}

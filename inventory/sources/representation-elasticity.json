@@ -1,0 +1,8 @@
+{"repo":"representation-elasticity","commit":"06ac3e74e5c3cff3221a597f4caf82478598b884","files":[
+["01_Core_Theory.md",[[3,20,["definition"]],[22,46,["notation"]],[122,160,["definition"]],[256,300,["definition"]],[342,350,["conjecture"]]]],
+["02_Representation_Elasticity.md",[[22,74,["definition"]],[110,140,["formula"]],[142,188,["formula"]],[440,442,["definition"]]]],
+["03_Mathematical_Formalization.md",[[20,64,["formula"]],[66,94,["definition","formula"]],[96,127,["definition","formula"]],[129,181,["definition","formula"]],[183,216,["formula"]],[218,237,["definition","formula"]],[239,249,["notation"]],[251,261,["notation"]],[263,273,["notation"]],[275,309,["definition","formula"]],[311,337,["notation"]],[339,377,["formula"]],[379,416,["definition","formula"]],[418,444,["definition","notation"]]]],
+["04_Benchmark_Design.md",[[35,59,["definition"]],[181,235,["definition"]],[350,358,["conjecture"]]]],
+["FORMALIZATION.md",[[3,25,["notation"]],[27,51,["definition","formula"]],[53,86,["definition","formula"]],[88,119,["formula"]],[121,148,["formula"]],[150,166,["formula"]]]],
+["README.md",[[17,75,["conjecture"]],[77,100,["formula"]],[206,210,["conjecture"]],[212,221,["derivation"]],[244,249,["conjecture"]]]]
+]}
