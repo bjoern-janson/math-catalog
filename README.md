@@ -29,6 +29,10 @@ This catalog collects mathematical statements from seven research repositories. 
 
 The F series collects definitions, scores, models, conditions, conjectures and algorithms in neutral notation. These entries are separate from the 72 source statements. Their labels describe how to read them, without claiming originality or proof.
 
+[Inspect formula provenance](formulas/PROVENANCE.md) · [Reference data](formulas/provenance.json)
+
+Every F entry links to its published catalog version. Seven have a matching mathematical form in a public comparison, 18 have partial support only and 64 have no recorded comparison. These links do not establish which passage inspired a formula.
+
 ## Explore beyond the catalog
 
 [Inventory index](inventory/index.json) · [Search script](inventory/find.py)
@@ -50,3 +54,11 @@ The labels come from the source authors. No entry has a Lean proof in this repos
 Run `python3 -m unittest -v` from the repository root with Python 3.10 or later. The tests check the local index, source references and battery implementation. They work offline and do not assess the mathematical arguments.
 
 The [battery experiment](battery/README.md) is a separate worked example of finite automata. Its [proofs](battery/MATHEMATICS.md) and [measurements](battery/results.json) are outside the 72-entry count. The original `math2.py` and `experiment.py` commands still work from the root.
+
+## Source verification
+
+Run `python3 audit_sources.py` from the repository root with internet access. This optional check reads each pinned public file once from GitHub. It compares all R excerpts with their declared lines, checks each F record against its published JSON and verifies the recorded comparison passages by SHA-256. Line numbers start at one and include both endpoints. The digest covers UTF-8 text joined with LF, without a trailing line separator. Spaces are significant.
+
+To use files retrieved separately, run `python3 audit_sources.py --mirror DIRECTORY` with files arranged as `DIRECTORY/repo/commit/path`. Missing files and mismatches are reported separately. Either gives a nonzero exit status. The audit checks text fidelity only. Formula interpretation, attribution and proof validity require human review.
+
+When adding a formula, pin its published JSON object in [the reference data](formulas/provenance.json) and update [the reading view](formulas/PROVENANCE.md). Record only public comparisons you can explain. Leave comparisons empty when uncertain.

@@ -1,0 +1,1379 @@
+{
+  "format": "math-catalog.provenance/1",
+  "owner": "bjoern-janson",
+  "entries": [
+    {
+      "id": "F001",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 5,
+        "end": 12,
+        "sha256": "277fbc29b2a10c6a5b48a71a940ff8d857fdfb2286ee966ba62c14731e46aba9"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "theory/phase_transitions.md",
+          "start": 41,
+          "end": 47,
+          "sha256": "72c4a175b3fd8bde4655d1e4daa3f010b89ed62df683728e319bcf93294967e1",
+          "relation": "match",
+          "note": "Fixed transition with state and external input."
+        }
+      ]
+    },
+    {
+      "id": "F002",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 13,
+        "end": 20,
+        "sha256": "3394a565c3fac6caa5f28a8eee4d21c01507e5a0fe18a73c1ce9017fca31c5f9"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "theory/phase_transitions.md",
+          "start": 46,
+          "end": 53,
+          "sha256": "2f7d8964e24669533271ff1abc665c81ec9ff4e5a588f26e1ffdc578dc356e9a",
+          "relation": "partial",
+          "note": "The source updates the transition function explicitly. F002 leaves its evolution unspecified."
+        }
+      ]
+    },
+    {
+      "id": "F003",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 21,
+        "end": 28,
+        "sha256": "edc354bc3321b18ee951f51329838a3653a41f9c316b00162247d9a080d628de"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/mathematical_model/state_transition_equations.md",
+          "start": 17,
+          "end": 29,
+          "sha256": "1b0c21f2448dd23c2de24b83d25577bf5be33ec77fa9f5444eb3618b72652dd6",
+          "relation": "partial",
+          "note": "Six components coincide. F003 separately adds representation and constraints."
+        }
+      ]
+    },
+    {
+      "id": "F004",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 29,
+        "end": 36,
+        "sha256": "1515abe8406a074d87a5bc99e14710fda998f5b8f3090eeeb74cdc2c76c97605"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F005",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 37,
+        "end": 44,
+        "sha256": "bc18c392502321292cc18f127b9a6a4b3b0a831e439a2f4ac7aa092ec73481bf"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F006",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 45,
+        "end": 52,
+        "sha256": "881c0b508322f156138ed07503b2d0b401a87f028dc0295f4a9f651ca12e0990"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F007",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 53,
+        "end": 60,
+        "sha256": "3e4c149988b0bf12a85968615fb0de7bb99180ed990b5a1fc8aaf2f55188e9dd"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F008",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 61,
+        "end": 68,
+        "sha256": "a65b974486565475ea621596b9b5957c21fc318b004b1ea5cfd8074d3c50c81c"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F009",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 69,
+        "end": 76,
+        "sha256": "6a6df636d764b59e50f6916ddb53dd501e711588184b5209eed925907efd36c8"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/mathematical_model/state_transition_equations.md",
+          "start": 56,
+          "end": 62,
+          "sha256": "f52762b9211dbfa7fe9c2cc4c3512b58dcf7bb9dd06c54517b97090c99bd2e9c",
+          "relation": "partial",
+          "note": "Covers the generator bound only. The fractional convention needs separate support."
+        }
+      ]
+    },
+    {
+      "id": "F010",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 77,
+        "end": 84,
+        "sha256": "2bdeba0cad68cd39c44f32e185209a6807e4f4b16d2f4d35ba8716fc81f65cac"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/mathematical_model/state_transition_equations.md",
+          "start": 77,
+          "end": 81,
+          "sha256": "03230192cc4d293ebb7ba480f6402347b550e18b7bb68f9eb55b8e9239fd9988",
+          "relation": "match",
+          "note": "Execution capacity lies in the unit interval."
+        },
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/mathematical_model/state_transition_equations.md",
+          "start": 283,
+          "end": 295,
+          "sha256": "52dd70dbaa307c78ca7e35a8d8f05981c8c005ef50dcbd2a3168161197a27025",
+          "relation": "match",
+          "note": "The zero execution condition in the description concerns frontier growth."
+        }
+      ]
+    },
+    {
+      "id": "F011",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 85,
+        "end": 92,
+        "sha256": "76634740f33010fac46ae385ee3765b5e18879c5693e59d07ce73259981994b4"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/mathematical_model/state_transition_equations.md",
+          "start": 301,
+          "end": 309,
+          "sha256": "199131c538f47c2020f3d42934917ae5424a44db5ec27ee2adb31ecdae8aba98",
+          "relation": "partial",
+          "note": "The source also depends on previous capability. F011 drops that input."
+        }
+      ]
+    },
+    {
+      "id": "F012",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 93,
+        "end": 100,
+        "sha256": "c1efe77ac0b8590b4a7fcd3cfd7fea49a2e5eb5be12d5821c457535ec9c28dea"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F013",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 101,
+        "end": 108,
+        "sha256": "bd39b2cef48985f334b16da4c3e8cfa6b73a6c856611242881b4752f82afd876"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/02_mathematical_formalization.md",
+          "start": 192,
+          "end": 206,
+          "sha256": "4aa3e6b2783b09cc4ca1e4ce35cc674b176ecca3ac32c67abb7fc3b055611e63",
+          "relation": "partial",
+          "note": "The observation feeds a stateful update. F013 compresses this to a static composition."
+        }
+      ]
+    },
+    {
+      "id": "F014",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 109,
+        "end": 116,
+        "sha256": "d9737be0a39b740c0c0236dade2d84adf935628d32fea7f62351d64c9d7405b4"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/02_mathematical_formalization.md",
+          "start": 210,
+          "end": 214,
+          "sha256": "0b98d363d9a7631e6886b0e9fc8a53a14344e64ef0319d183ca9a0c8c5c529a4",
+          "relation": "partial",
+          "note": "The policy takes a model and values. F014 retains only the model argument."
+        }
+      ]
+    },
+    {
+      "id": "F015",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 117,
+        "end": 124,
+        "sha256": "8ec123d3d2dacb1d938ee4388720ab2bb3c4ee2e65b56591094d0363b221c0c4"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F016",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 125,
+        "end": 132,
+        "sha256": "b374798b5a99ee4b209d4138e3639d1a0d55571e9982a0b8213fb08b08ce04fd"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F017",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 133,
+        "end": 140,
+        "sha256": "8fa419d73cf552ec5c5965f1b4f7264f19d11e2ae2069bbe401eb98357d38fbc"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/02_mathematical_formalization.md",
+          "start": 264,
+          "end": 286,
+          "sha256": "23c10c9152d8fb90207b89e6e4775709bb339a2adf9d2c9159f89e8a1476c367",
+          "relation": "partial",
+          "note": "Separate configuration and search updates use observations here. F017 uses a shared error signal."
+        }
+      ]
+    },
+    {
+      "id": "F018",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 141,
+        "end": 148,
+        "sha256": "c9dad09cd2bd6c679058ac66bbc8a8ae56b87b8401dde0a6ac08e60d3ae1efb8"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F019",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 149,
+        "end": 156,
+        "sha256": "2fc878d3b6befa05e4a905220c1f0f8df881cf798d83cd7578b2fce70c5cb5f4"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F020",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 157,
+        "end": 164,
+        "sha256": "3efcf79aa1451a5bdd30f8611f9911e9f2bc6868440b29c5fee33053545bceda"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/04_reachable_space.md",
+          "start": 215,
+          "end": 223,
+          "sha256": "f644bec60dd12db149e7f4d75b456d1b3d44ad315a014962ca533ca87e91f2d9",
+          "relation": "partial",
+          "note": "Gives the subset relation only."
+        },
+        {
+          "repo": "meta-process-framework",
+          "commit": "642cb6bcd131309b9e9628fc39f228b92e4ed966",
+          "path": "README_2.md",
+          "start": 162,
+          "end": 174,
+          "sha256": "f5084319554eccc869a7095c1865fa4ef3e5393ce0aacb932f039d195bb65cc0",
+          "relation": "partial",
+          "note": "Counts accessible transformations. F020 counts states."
+        }
+      ]
+    },
+    {
+      "id": "F021",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 165,
+        "end": 172,
+        "sha256": "a6d5321a1f4a6cffdbb4d589192cf4af327507cc80ede6bce36071a10867c7d0"
+      },
+      "comparisons": [
+        {
+          "repo": "computational-leverage",
+          "commit": "ef5f604ffec0922420c41f9921dee235583f3339",
+          "path": "README.md",
+          "start": 68,
+          "end": 77,
+          "sha256": "ec87480d57f38dfe81d27f10acc9f4225601cf387b92a38ffad3bd19f2ff5c1a",
+          "relation": "partial",
+          "note": "Counting measure gives the same difference for successive sets. The source compares intervention and baseline."
+        }
+      ]
+    },
+    {
+      "id": "F022",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 173,
+        "end": 180,
+        "sha256": "35ddc0edf0b6d03b9b854e681035b646af5403456deb969f3b865c43de9af2b9"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F023",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 181,
+        "end": 188,
+        "sha256": "6cf47f49b1315303394ec1fbbe1758cc5a41a8f1ece5e9c1aefcfbce9db62b04"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F024",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 189,
+        "end": 196,
+        "sha256": "6d35708e926e47f4107b5fe2ee93bd992ddbb4ab391bb3eb9d438b224d2d9a9a"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/04_reachable_space.md",
+          "start": 481,
+          "end": 491,
+          "sha256": "20c9089ae8082cab5b079d17e9a3ea3318106cd5f8bba7c159acaed7a967dbb1",
+          "relation": "match",
+          "note": "Count useful discoveries per resource consumed, taking resource use as search cost."
+        }
+      ]
+    },
+    {
+      "id": "F025",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 197,
+        "end": 204,
+        "sha256": "8790dabf5fdd0f396a319c7f93aebecfa2eda7dc92bb162c357103bf6cc171ee"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F026",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 205,
+        "end": 212,
+        "sha256": "59640a97b78ac01c7c08c9a2f7784cb6c7ef474c3d0a2bee30d69ee2ab434e46"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F027",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 213,
+        "end": 220,
+        "sha256": "58f14e53014f35917923c7ab2d3e3445ed3e9aff093b7b1725a4ab5b90e3dcc0"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F028",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 221,
+        "end": 228,
+        "sha256": "e75a4914d54f14c85fa943bfc7567bc3cc867e32adfbe40564caf62e3f67150d"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/05_evolutionary_velocity.md",
+          "start": 57,
+          "end": 74,
+          "sha256": "648c88fb43d509855cc86161be2020df020bd07eac0e5d94c7160e98cc88e739",
+          "relation": "match",
+          "note": "First and second capability derivatives, renamed v and a."
+        }
+      ]
+    },
+    {
+      "id": "F029",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 229,
+        "end": 236,
+        "sha256": "ef68cf710a523960c1671459eda3e27bb7ec533ca07bb02900300f01ad8f78a7"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/mathematical_model/state_transition_equations.md",
+          "start": 333,
+          "end": 351,
+          "sha256": "e180f9df844cd0d008b4f0dd3eceb67ec61e3965233018a59b6b4a9da49de195",
+          "relation": "partial",
+          "note": "The generator derivative agrees. The source uses a different proxy."
+        }
+      ]
+    },
+    {
+      "id": "F030",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 237,
+        "end": 244,
+        "sha256": "3272b9c122927ec5862aa939bfdaf36c7d780465acd47688a5b45866e4344621"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F031",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 245,
+        "end": 252,
+        "sha256": "206a21c7001580b51ff10d18c25b2aa7a337dbfc3d39da40c17d84ea7abbb828"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F032",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 253,
+        "end": 260,
+        "sha256": "19adbdd268aeeeac1b1b7681baf3ac661262f43bb0282333733a3c77a8c7cec5"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F033",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 261,
+        "end": 268,
+        "sha256": "a8aff94200e87b6847761d3261cbab748dec6910bbf9c54875d40dd7a1f1a7b8"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F034",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 269,
+        "end": 276,
+        "sha256": "30f9b4c201cbe046348bd21bc45381454630b5ced5fcdfaa902e51e056bb2c5a"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F035",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 277,
+        "end": 284,
+        "sha256": "26842c28d8555cc42c67cf94be18f1d7cc2f0d5ef77dae55e0acababd8b38994"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F036",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 285,
+        "end": 292,
+        "sha256": "febd10b9c6cff5c7655fd33b3aa3dbe95b847a579bc7d4ec8a1dde0e7a9b09a4"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "formal/notation.md",
+          "start": 603,
+          "end": 619,
+          "sha256": "0eac439c9202a08d4d6c3e0a536a43bf81a2c913c87b3107da37d78939af7ee3",
+          "relation": "partial",
+          "note": "Same ordering of times. The source uses evolutionary velocity for the middle event."
+        }
+      ]
+    },
+    {
+      "id": "F037",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 293,
+        "end": 300,
+        "sha256": "9d409a7c14807d80f85c59b03b91c8930733a965f2e05e6fa09e588f7defb128"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F038",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 301,
+        "end": 308,
+        "sha256": "ee670628a1b86b9efafddc0470d8e1f86c08ac85cc93f57e79c64dc873a71a1f"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F039",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 309,
+        "end": 316,
+        "sha256": "bdb1fe8b8921f0824e7591ec44cb748e0e3db7f1f7f14da9f9177ccce57d5284"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F040",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 317,
+        "end": 324,
+        "sha256": "d36d3a666ea20bc2c336dd097ba16618bdd37ccec0a4e4f4ea0af6d208885254"
+      },
+      "comparisons": [
+        {
+          "repo": "resolution-horizon",
+          "commit": "3ea1c49c7afde90ff81003e4908f9705ba33fea3",
+          "path": "docs/mathematical_specification.md",
+          "start": 40,
+          "end": 47,
+          "sha256": "fda0f368452626e60011a801828dcd87f285d99f6eff4f369a03a82fa10413d7",
+          "relation": "partial",
+          "note": "Discusses two-part coding and compares conditional lengths without the F040 minimization."
+        }
+      ]
+    },
+    {
+      "id": "F041",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 325,
+        "end": 332,
+        "sha256": "3dd13f33619abde6792a77670df3335e1d2b8717069efa542f90ad4f478c61bc"
+      },
+      "comparisons": [
+        {
+          "repo": "ancestor-architecture",
+          "commit": "b033c214144c43f498a7bcf56b8d3bd57b5d6f2c",
+          "path": "formal_notation.md",
+          "start": 59,
+          "end": 73,
+          "sha256": "6d04a2781dfd7c87837669400be33e489d59a6906374d6ae92700daad796f2ce",
+          "relation": "partial",
+          "note": "Preserved structure per complexity. F041 narrows the measures to utility and description length."
+        }
+      ]
+    },
+    {
+      "id": "F042",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 333,
+        "end": 340,
+        "sha256": "81486dcdd93063d6bb0fee612d7ef3e20b310795c4bb22f362cdb429434b21b4"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F043",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 341,
+        "end": 348,
+        "sha256": "e96f425d242696da208eb9ddfae23e839005a70d11c75ce5a2309eb3e4e614c3"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F044",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 349,
+        "end": 356,
+        "sha256": "4dd518b1fc8259c54883887d5efd7474e4362d5742b63f0dffea292e5bd4770e"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F045",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 357,
+        "end": 364,
+        "sha256": "4d62191e8de7681796a32726b27e90d74c40365801d192c095294381faf4ff3a"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F046",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 365,
+        "end": 372,
+        "sha256": "15a7e93b254e6e26eea6475ee7375154e1b3d3ad15fdabb3bfdaa100af8e6498"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F047",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 373,
+        "end": 380,
+        "sha256": "887837e0740db23e98be4f82e3b71bc513c917730d765e472d109b0c6db56239"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "measurement/causal_identification.md",
+          "start": 88,
+          "end": 106,
+          "sha256": "a7a2f5804c160a0d6149560ddf11b7f9322d0ec6594347265f2be07022568e3e",
+          "relation": "match",
+          "note": "Same potential-outcome contrast applied to future capability."
+        }
+      ]
+    },
+    {
+      "id": "F048",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 381,
+        "end": 388,
+        "sha256": "59aa8fbe0d6fda8a1f9dff22ba731e124728f9cfd6b1df3d5e9aa320db3813a8"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-evolutionary-dynamics",
+          "commit": "14eb5daf01edb086b0fb29f3860bf730d55a850f",
+          "path": "docs/06_causal_mass_extension.md",
+          "start": 313,
+          "end": 326,
+          "sha256": "89d88ccaa5169c36e54881f9235fa3b395f675eba9776ce019878cabfeb6019d",
+          "relation": "match",
+          "note": "Directed KL comparison with and without intervention."
+        },
+        {
+          "repo": "alignment-spine",
+          "commit": "7b7c484e9b81db394e2f759b849d9a17548ce80d",
+          "path": "README.md",
+          "start": 156,
+          "end": 163,
+          "sha256": "b01367e7d10e81a81f1c082d80416f04c179d4693810f9c27326e30b21cedbe3",
+          "relation": "match",
+          "note": "Directed KL comparison with and without an agent."
+        }
+      ]
+    },
+    {
+      "id": "F049",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 389,
+        "end": 396,
+        "sha256": "ed5ed52f0fba3ea499498dd1937b1a809840d889443ea8ee1ab9c54dc933b7ab"
+      },
+      "comparisons": [
+        {
+          "repo": "recursive-adaptive-dynamics",
+          "commit": "5b305d2c7d7c4e342a484e59b0bb437727da2abf",
+          "path": "core/metrics.md",
+          "start": 94,
+          "end": 100,
+          "sha256": "06850540d33cb2a3873161609ad339ded14d041da403fff5c4bdd48f8c2d896b",
+          "relation": "partial",
+          "note": "Same divergence for two distributions without the indexed model interpretation."
+        }
+      ]
+    },
+    {
+      "id": "F050",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 397,
+        "end": 404,
+        "sha256": "5c84fe75341cc7ed5442e4aaf0e77dae05e3da6649a8ab4c47e38a0f4df60c01"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F051",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 405,
+        "end": 412,
+        "sha256": "03985070c2361840e01fe889f34324d5d01702ebaa15d5d037fb8bb87062ea2b"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F052",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 413,
+        "end": 420,
+        "sha256": "f94586148d5720129206f3b22e6c2e8efeb017529dde9be8c43589b97b61ac69"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F053",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 421,
+        "end": 428,
+        "sha256": "3cb961661c502206c25c141ae1325b98f38c63af738af6e6cec0cc18b0cd2f97"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F054",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 429,
+        "end": 436,
+        "sha256": "0573d161eedbcdb8bba8671eb840ba02ab01715611ff50417ac673fe1fc1aa4f"
+      },
+      "comparisons": [
+        {
+          "repo": "constitutional-correction-capacity",
+          "commit": "29914ee25f7ab64820508ac6f59098f9a146fb88",
+          "path": "docs/operationalization.md",
+          "start": 68,
+          "end": 77,
+          "sha256": "fe5bfa86c3cc1ec28285b99df7f5e5e1ecf5d9bbf133deaac263345a2dc9eede",
+          "relation": "match",
+          "note": "One minus discrepancy with prediction loss as the discrepancy."
+        }
+      ]
+    },
+    {
+      "id": "F055",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 437,
+        "end": 444,
+        "sha256": "abac9f5c9cf605be1997a76eadfefe5a8c429e1e784ed6bf2b621f0ecbcbc09f"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-metric-compiler",
+          "commit": "47e6423d0da177730d1553d48df74510501778ab",
+          "path": "mapping-quality.md",
+          "start": 69,
+          "end": 71,
+          "sha256": "80d3eb250c8f8a26b1915382c187e35cfe7e083e38472d210c97b67723201aa9",
+          "relation": "partial",
+          "note": "F055 requires a positive value of this negative derivative when discrepancy is KL. The line alone supplies no sign guarantee."
+        }
+      ]
+    },
+    {
+      "id": "F056",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 445,
+        "end": 452,
+        "sha256": "8af05a5fe1f53b3c619f5cdc3e3e26175c2791c1176f2d33f8b34fb3cc9a9edb"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F057",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 453,
+        "end": 460,
+        "sha256": "1c8d77892624f4b2b1ba4bf9296f0aa21dfaf24d64538d1d47a4f0ee17b3ee02"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-intelligence-theory",
+          "commit": "20ac0fe1f085a35ce44effd92056df848919f16c",
+          "path": "PAGE_1.md",
+          "start": 94,
+          "end": 105,
+          "sha256": "8054973615a5d3e94669b7cfaf2ac54180347f0b3e806d584b3c8b8921bd7098",
+          "relation": "partial",
+          "note": "The prose compares rates but the displayed inequality compares levels. Only the prose supports the rate interpretation."
+        }
+      ]
+    },
+    {
+      "id": "F058",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 461,
+        "end": 468,
+        "sha256": "de0b6781dbea5efd1f24eb80f5e7e62004dd2fdbdf6eb8b381c4a281d47f23bd"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F059",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 469,
+        "end": 476,
+        "sha256": "c19e03ed9c05d0b26c6f85b3e9b49cd6e8881b9a2a4993e32b3accc06f774b14"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F060",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 477,
+        "end": 484,
+        "sha256": "4d25f62609d626fd27c02545dc6e0d3e5471b9b03206c886be7aa497440ecaad"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F061",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 485,
+        "end": 492,
+        "sha256": "4e7f57a8f00f3b10777c93fda5b3c01309a77f6ac362eede07ed1ff146da5b53"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F062",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 493,
+        "end": 500,
+        "sha256": "b07542bd874541aa5c93bc9c85aa535ef43b414f50cc728c68f6a8ae4fad4450"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F063",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 501,
+        "end": 508,
+        "sha256": "134c424377ca95fc49648fde13242df62f0ee3b5957c39ec4ac82f3ce7168d1f"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F064",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 509,
+        "end": 516,
+        "sha256": "c7d8c992e954fdce2bb63acae9d86a8e15619e98191ab7a8bb3c2ba1f80594aa"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F065",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 517,
+        "end": 524,
+        "sha256": "267bba6964edf3c0d988ab5d23fcf7e00da95d342fe399ef4f9930965023fbb9"
+      },
+      "comparisons": [
+        {
+          "repo": "computational-leverage",
+          "commit": "ef5f604ffec0922420c41f9921dee235583f3339",
+          "path": "README.md",
+          "start": 83,
+          "end": 92,
+          "sha256": "fd8206c097e8292c7fe23fc3c1069aa4fa2a0c6b89269727938738dd96136605",
+          "relation": "partial",
+          "note": "The incremental synergy can serve as the interaction term when both gains share a baseline."
+        }
+      ]
+    },
+    {
+      "id": "F066",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 525,
+        "end": 532,
+        "sha256": "c85754fa63c411034575732dc288353e3aaa51364c89eee6354326cf53092c7a"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F067",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 533,
+        "end": 540,
+        "sha256": "23a373b6eb4deab25dff29a972e8f38af2062498c336e2c02e75ed45e69c5700"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F068",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 541,
+        "end": 548,
+        "sha256": "468a89c4ad75bc3ae777220af66bd6f5b19e7c200daea22c0cf884bd7a088cc6"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F069",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 549,
+        "end": 556,
+        "sha256": "b716ea88572ed81bb602dcf5fcfd333bc27007711fb862d5d2064209505e7aa5"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F070",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 557,
+        "end": 564,
+        "sha256": "25e9e771f36617f6b10bcccd12f501f27d4e3db913ee96b29ace42b8ac1524ab"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F071",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 565,
+        "end": 572,
+        "sha256": "de184cc28f6555a0b3cc205d9a6c615cd630267675326dd6eb90681f06cdce1a"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F072",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 573,
+        "end": 580,
+        "sha256": "c208aad23bd6caba2d5751e2b289e2b0669a236de2c432e7c5c37871d7d5e253"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F073",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 581,
+        "end": 588,
+        "sha256": "811c9aa8c5cb4f2fbe7ac3f1e7556ee1bf994ebe2e6a558a79fcf69ca65a0d9b"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F074",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 589,
+        "end": 596,
+        "sha256": "428feb7a4e0d95da042a50863e7bc06fa33a932cfc6e1ee36216fb12c54e3088"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F075",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 597,
+        "end": 604,
+        "sha256": "bccb643a5b7ded23d7f8c54e64c4e5627a99bac287663efc039a6dd156df4004"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F076",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 605,
+        "end": 612,
+        "sha256": "ccb65cab32e8b34788840779caa059cfe44bf6c0f412bc635364dbdf6731c293"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F077",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 613,
+        "end": 620,
+        "sha256": "ef492cdcdb7ba4663ffb0429b2735793f882075b11d424018a78eadf09bbdb1c"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F078",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 621,
+        "end": 628,
+        "sha256": "94d7c0f7c5e6604f40d59d8d571efbca6b889e4566cd93d554b1dce8337bba6f"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F079",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 629,
+        "end": 636,
+        "sha256": "d47f76f70e77677d7a604a644a3f9ad3f0402ddc2670d7fa2994f0fe7c2d4e8c"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F080",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 637,
+        "end": 644,
+        "sha256": "89f92549d79296b17e2f311204a05975059178eb597411cf2ac1913bf30707bd"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F081",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 645,
+        "end": 652,
+        "sha256": "e1aaf29e96da64f2f6dd70da7491b742108e841bb85ddfcd632654bff3898f68"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F082",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 653,
+        "end": 660,
+        "sha256": "a52eab8bdb9a2bde28ad6240430d44453c3b25a3e61580d071756af5ed11b27a"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F083",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 661,
+        "end": 668,
+        "sha256": "5d0439089669f3486f359e394bb1993b925224692070be5e9a574574e0f08f32"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F084",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 669,
+        "end": 676,
+        "sha256": "9676db305edba6343a06411e0d5628da28ec8df7d24862529de338401d762f7a"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F085",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 677,
+        "end": 684,
+        "sha256": "efa31103d1e0a535c5b9253ade0d3f7dacde37ebe2fda15091379cbe3efba769"
+      },
+      "comparisons": [
+        {
+          "repo": "adaptive-metric-compiler",
+          "commit": "47e6423d0da177730d1553d48df74510501778ab",
+          "path": "formalism.md",
+          "start": 79,
+          "end": 88,
+          "sha256": "4d43591864df02db63cd9383e139d9d09f8ec89514aed3d0e74c43985fe3f89b",
+          "relation": "partial",
+          "note": "Names the logistic function without specifying the stable numerical branches."
+        }
+      ]
+    },
+    {
+      "id": "F086",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 685,
+        "end": 692,
+        "sha256": "23cf196aa66c70eb8f14f29abb045efdb13e6e1c0b793d672b91109fdd6272b9"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F087",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 693,
+        "end": 700,
+        "sha256": "e784dfaa0c6f87cc766f157385a9349a03274af7a30b3cdb7bcfa24540032ed3"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F088",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 701,
+        "end": 708,
+        "sha256": "50422844500288900ffa8ad7a6220a6066404633de6f5ce2aa71b388e1ac556b"
+      },
+      "comparisons": []
+    },
+    {
+      "id": "F089",
+      "publication": {
+        "repo": "math-catalog",
+        "commit": "91e1427eb21054e6d96051b5698f3b11d578f162",
+        "path": "formulas/entries.json",
+        "start": 709,
+        "end": 716,
+        "sha256": "2e0844dcae716f5d2656bc909df1a64b49010520c754a87f0bc20ebdbac53622"
+      },
+      "comparisons": []
+    }
+  ]
+}

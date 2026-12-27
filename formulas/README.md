@@ -1,6 +1,6 @@
 # Formula collection
 
-[Catalog home](../README.md) · [Machine-readable entries](entries.json)
+[Catalog home](../README.md) · [Machine-readable entries](entries.json) · [Provenance](PROVENANCE.md) · [Reference data](provenance.json)
 
 These 89 restatements use local symbols and omit source-specific examples. Each formula stands on its own. Repeated forms are grouped where possible. Some entries express standard methods, others describe proposed models or tests. They do not add to the theorem count.
 
