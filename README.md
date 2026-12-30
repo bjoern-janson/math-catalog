@@ -10,6 +10,7 @@ Liquid Wood Labs · 27 December 2026
 2. [Compare the concepts](CONCEPTS.md) to see what each project means by sufficiency, reach and repair.
 3. [Trace the dependencies](DEPENDENCIES.md) to distinguish deductions from analogies.
 4. [Explore the open problems](OPEN_PROBLEMS.md) for questions and tests that could settle them.
+5. [Recover hidden task overlaps](repair/README.md) from memory costs and run `python3 -m unittest -v test_repair` for the finite checks.
 
 The guides interpret selected sources. The original statements, formulas and candidate passages remain separate collections.
 

@@ -2,7 +2,7 @@
 
 [Catalog](README.md) · [Synthesis](SYNTHESIS.md) · [Concepts](CONCEPTS.md) · [Dependencies](DEPENDENCIES.md)
 
-These questions are open in the work reviewed here. Each proposed test focuses on one claim. None is a claim of priority or an experiment already run.
+These questions are open in the work reviewed here. Each proposed test focuses on one claim. Follow-up results are linked separately. No priority is claimed.
 
 ## 1. Which distinctions should a system keep?
 
@@ -11,6 +11,8 @@ These questions are open in the work reviewed here. Each proposed test focuses o
 **Smallest useful test.** Fix a finite family of possible next targets, a storage limit and a cost for each allowed query. Among representations sufficient today, minimize the worst repair cost over that family. Enumerate small cases exactly. Compare against keeping the most frequently requested features and against a policy that stores only the current answer and buys missing information later. Charge all policies for storage and queries on the same terms.
 
 **What would settle it?** A decision rule with a proved bound for a declared target family, or a pair of indistinguishable histories requiring opposite retention decisions. A tie across symmetric targets would give no reason to favor either field in the [worked example](SYNTHESIS.md).
+
+**Partial resolution.** [Optimal retention and overlap reconstruction](repair/README.md) gives the exact minimax rule for disjoint independent binary fields at unit probe cost. For overlapping coordinate tasks it recovers the incidence structure from restricted zero-probe costs. The general cost model remains open.
 
 ## 2. Did the generator gain a capability?
 
